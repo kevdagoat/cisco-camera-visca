@@ -3,7 +3,7 @@
 Tooling for using Cisco TTC8-07 / Precision HD cameras without their original codec.
 
 Tested on
-- Cisco Precision 60 (working)
+- Cisco Precision 60 TTC8-07 (working)
 
 Based on the great work done by ajaksalad (https://github.com/ajaksalad/cisco-camera-control)
 I helped Codex reverse engineer the firmware, decompile the HalleyController binary and decode the DORIC protocol.
