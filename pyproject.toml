@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cisco-camera-visca"
+version = "0.1.0"
+description = "VISCA-over-IP bridge tooling for Cisco TTC8-07 cameras"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+cisco-camera-visca = "cisco_camera_visca.cli:main"
+cisco-camera-provision = "cisco_camera_visca.provision:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cisco_camera_visca"]

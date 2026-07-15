@@ -1,0 +1,184 @@
+[
+  {
+    "name": "/pki/signcert.pem",
+    "offset": 1136,
+    "size": 3973,
+    "flags": 0,
+    "sha256": "40ac69c1dadc310f3fdc9232727493c470d0fe1eaf6ddff49fd1da7ff607ddc5"
+  },
+  {
+    "name": "cfg/no_ca_corr_table.csv",
+    "offset": 5109,
+    "size": 96,
+    "flags": 0,
+    "sha256": "34de032baf61e42b58670003e6110138bd97e0e275be40e2f1e5881832458205"
+  },
+  {
+    "name": "cfg/ca_corr_table.csv",
+    "offset": 5205,
+    "size": 111,
+    "flags": 0,
+    "sha256": "e7d82afd2b26e064b811aaa19d7cc9831d22e92599cd292ea3ae066dbdaf7d88"
+  },
+  {
+    "name": "cfg/psnr_table.csv",
+    "offset": 5316,
+    "size": 745,
+    "flags": 0,
+    "sha256": "2c1f58a0b20020b99b7fcb6ac70b6e5a2d1ef90c72045bb0e95fc32dcd780155"
+  },
+  {
+    "name": "cfg/nr.cfg",
+    "offset": 6061,
+    "size": 40,
+    "flags": 0,
+    "sha256": "387c104577c5ad38e811336cbd5000d60148949fbfff4c4aa0f70659441b42ee"
+  },
+  {
+    "name": "rwfsfunctions",
+    "offset": 6101,
+    "size": 2531,
+    "flags": 0,
+    "sha256": "731a986c399ef06efa4556be223da497041f11fd17dbedb85543f7c13b489187"
+  },
+  {
+    "name": "/postinstall.d/rwfs.hook.exec",
+    "offset": 8632,
+    "size": 7018,
+    "flags": 0,
+    "sha256": "b5c7c8b7ee8e15feed783045348ff7eed993b1a7550dbb1bf55902686df8d5f2"
+  },
+  {
+    "name": "s01654-main.hex.wrapper",
+    "offset": 15650,
+    "size": 3342,
+    "flags": 0,
+    "sha256": "c94a555124ce128a7c560a4cad5222e55337c9984c114f6fcf65d1f3991018bc"
+  },
+  {
+    "name": "s01654-main.hex",
+    "offset": 18992,
+    "size": 3110,
+    "flags": 0,
+    "sha256": "bd81c3ca964300a9c4b9facd7fcfd87cb3a58577ee40805c3eca02c5390e74a6"
+  },
+  {
+    "name": "fpga/s01778_qsys_define",
+    "offset": 22102,
+    "size": 34586,
+    "flags": 0,
+    "sha256": "0c07c4df26d82b8e7631c72d112578d63c3c56b26cdc18424000b4c7c5c641b3"
+  },
+  {
+    "name": "fpga/s01778fpgaconfig.rbf.wrapper",
+    "offset": 56688,
+    "size": 17223208,
+    "flags": 0,
+    "sha256": "b62998c8e35c6cee53a879af812b9d46bcb9a47c91ff3bdb035d440fbeb16d28"
+  },
+  {
+    "name": "/rwfs.conf",
+    "offset": 17279896,
+    "size": 118,
+    "flags": 0,
+    "sha256": "1c318a7694349fcd7874a02d4dddec234a3c3ce9b99418b85eca9d9748a37bda"
+  },
+  {
+    "name": "motor/application.hex",
+    "offset": 17280014,
+    "size": 132876,
+    "flags": 0,
+    "sha256": "b6a095a4d74a2389adc1ba54ace1ea2287e73fcfb52d015edb4fda72d0291766"
+  },
+  {
+    "name": "ubl",
+    "offset": 17412890,
+    "size": 12512,
+    "flags": 0,
+    "sha256": "bce3018a9806d5c923f88b555778395ebadcec30bed96c5e5db86d666bba5def"
+  },
+  {
+    "name": "pkgextract.elf",
+    "offset": 17425402,
+    "size": 88209,
+    "flags": 0,
+    "sha256": "00e83252b9d344e86a09f1d4b6f97ab9f1c64e793b3e061c8d4c459ecb0a1eb8"
+  },
+  {
+    "name": "bootsw",
+    "offset": 17513611,
+    "size": 658292,
+    "flags": 0,
+    "sha256": "05fe81b626c14b9f215b743bc6b1a5016f3f3e749277b18449b206a026b5a6c3"
+  },
+  {
+    "name": "partitions.conf.d/main",
+    "offset": 18171903,
+    "size": 58,
+    "flags": 0,
+    "sha256": "78971271f9626d631ef18d1d392b0d1489b874fe1853ab46ab9a2d573cb85a82"
+  },
+  {
+    "name": "/partitions.conf.d/secure",
+    "offset": 18171961,
+    "size": 50,
+    "flags": 0,
+    "sha256": "db37f91d9885fdfe16867159dc482a1a4d6049bc0aeaa5e5b4726976483e3ab3"
+  },
+  {
+    "name": "/secure.img",
+    "offset": 18172011,
+    "size": 1011712,
+    "flags": 0,
+    "sha256": "6536bf37ee3a341bf02e718c7e287bd23101bf3166f38738351f8a7597fc5ec4"
+  },
+  {
+    "name": "partitions.conf.d/extra",
+    "offset": 19183723,
+    "size": 49,
+    "flags": 0,
+    "sha256": "7719e42545307bd3d217a40ad4ebe43b6b64e5de7e6afe100d2d9b11c2b4293f"
+  },
+  {
+    "name": "kernel",
+    "offset": 19183772,
+    "size": 2212740,
+    "flags": 0,
+    "sha256": "983a997133860ca76397124f5aa3a53dc1c7939ae98a4e66b7613a1c4eac9897"
+  },
+  {
+    "name": "rootfs",
+    "offset": 21396512,
+    "size": 8955959,
+    "flags": 0,
+    "sha256": "86626d6a9262492e07bf3c969b55688aa03a08a00b687619a46effe6ffa7a2d9"
+  },
+  {
+    "name": "extra.img",
+    "offset": 30352471,
+    "size": 9023488,
+    "flags": 0,
+    "sha256": "89a55fc02a32ee43dfedb33237f3cbf4337323f8fd5843e2260e6536b52af686"
+  },
+  {
+    "name": "/apps.img",
+    "offset": 39375959,
+    "size": 3219456,
+    "flags": 0,
+    "sha256": "1868f55649e78ae6c5cd18312b547081b06d73fe05dd8b70f41053521d85041e"
+  },
+  {
+    "name": "vcinfo.txt",
+    "offset": 42595415,
+    "size": 44,
+    "flags": 0,
+    "sha256": "e40e2298e761ba9805575541979a7b5faf869e14da54551574d858c7f4bbcbf8"
+  },
+  {
+    "name": "/target.lst",
+    "offset": 42595459,
+    "size": 70,
+    "flags": 0,
+    "sha256": "849b71e6a24425a7705127b40a31c8c9f07c363562ec115cb11779f10f1183a4"
+  }
+]

@@ -1,0 +1,781 @@
+00091f78 t _GLOBAL__sub_I_HalleyDoricServer.cpp
+002cc3c4 b certificate::services::Pairing
+002cc470 b certificate::services::Pairing
+0018f740 T HalleyConfig::dump_config(Doric::CameraConfig const&)
+0018f8a0 T HalleyConfig::configure(Doric::CameraConfig const&)
+00187dfc T HalleyDoricServer::pan_cb_pos(int, int)
+00186078 T HalleyDoricServer::on_ir_async(unsigned char)
+00187e58 T HalleyDoricServer::tilt_cb_pos(int, int)
+00187f10 T HalleyDoricServer::focus_cb_pos(int, int)
+001892c0 T HalleyDoricServer::on_bus_error()
+00185c90 T HalleyDoricServer::on_bus_ready()
+00186e20 T HalleyDoricServer::pan_cb_async(int, int, void*)
+00186eec T HalleyDoricServer::tilt_cb_async(int, int, void*)
+00187150 T HalleyDoricServer::pan_cb_pos_get(int, int, void*)
+001878dc T HalleyDoricServer::digital_zoom_cb(int, int)
+0018831c T HalleyDoricServer::on_invalid_gain()
+001886e4 T HalleyDoricServer::on_video_format(int)
+00187880 T HalleyDoricServer::optical_zoom_cb(int, int)
+0018721c T HalleyDoricServer::tilt_cb_pos_get(int, int, void*)
+001873b4 T HalleyDoricServer::focus_cb_pos_get(int, int, void*)
+00188144 T HalleyDoricServer::on_motion_report(std::vector<bool, std::allocator<bool> > const&)
+00188abc T HalleyDoricServer::on_bus_disconnect()
+00187f6c T HalleyDoricServer::on_face_detection(std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> > const&)
+0018677c T HalleyDoricServer::pan_tilt_zoom_focus(bool, int, bool, int, bool, int, bool, int)
+00187eb4 T HalleyDoricServer::extended_zoom_cb_pos(int, int)
+00187084 T HalleyDoricServer::digital_zoom_cb_async(int, int, void*)
+00186aec T HalleyDoricServer::get_camera_controller()
+001899ec T HalleyDoricServer::on_camera_malfunction(camera_malfunction, bool)
+00186d5c T HalleyDoricServer::on_invalid_gain_async()
+00185f54 T HalleyDoricServer::on_video_format_async(int)
+00186fb8 T HalleyDoricServer::optical_zoom_cb_async(int, int, void*)
+00189308 T HalleyDoricServer::on_motion_report_async(int**, unsigned int, unsigned int)
+0018970c T HalleyDoricServer::on_face_detection_async(face_t const*, unsigned int)
+001872e8 T HalleyDoricServer::extended_zoom_cb_pos_get(int, int, void*)
+001866d4 T HalleyDoricServer::pan_tilt_optical_digital(float, float, float, float)
+001884ec T HalleyDoricServer::on_source_physical_address(Doric::SourcePhysicalAddress const&)
+0018619c T HalleyDoricServer::on_camera_malfunction_async(camera_malfunction, bool, void*)
+001863a0 T HalleyDoricServer::pan_tilt_optical_digital_step(bool, int, bool, int, bool, int, bool, int)
+00185dfc T HalleyDoricServer::on_source_physical_address_async(source_physical_address)
+001888d0 T HalleyDoricServer::on_ir(unsigned char)
+002cc2ec B HalleyDoricServer::self_
+00186bc8 T HalleyDoricServer::listen()
+001877c8 T HalleyDoricServer::pan_cb(int, int)
+00187480 T HalleyDoricServer::ptod_cb()
+00187938 T HalleyDoricServer::ptzf_cb()
+00187824 T HalleyDoricServer::tilt_cb(int, int)
+0018a040 T HalleyDoricServer::HalleyDoricServer(socklib::Listener&, doric::Transport&)
+0018a040 T HalleyDoricServer::HalleyDoricServer(socklib::Listener&, doric::Transport&)
+0018ac2c T HalleyDoricServer::~HalleyDoricServer()
+0018ac2c T HalleyDoricServer::~HalleyDoricServer()
+0018b8e0 W HalleyControllerImpl::set_call_led(Doric::CameraCallLedState)
+0018d4b4 W HalleyControllerImpl::set_ptzf(Doric::CameraPositionSet const&)
+0018b6f0 W HalleyControllerImpl::configure(Doric::CameraConfig const&)
+0018e4f4 W HalleyControllerImpl::subscribe(std::shared_ptr<Doric::HalleyObserver>)
+00194818 W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::end_upload(int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001929a4 W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::start_upload(int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int)
+00192ab4 W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::upload_chunk(int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001950f8 W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::check_upgrade(std::vector<Doric::SoftwareInfo, std::allocator<Doric::SoftwareInfo> > const&)
+00194298 W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::start_install(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+0019206c W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::pause_download(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+00194534 W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::start_download(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+00192104 W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::resume_download(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001949fc W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::hw_is_compatible(std::vector<Doric::SoftwareInfo, std::allocator<Doric::SoftwareInfo> > const&)
+00193294 W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::subscribe(std::shared_ptr<Doric::SoftwareUpdateObserver>)
+00192c70 W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::~SoftwareUpdaterDoricEmitter()
+001933e0 W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::~SoftwareUpdaterDoricEmitter()
+001933e0 W SoftwareUpdateManager::SoftwareUpdaterDoricEmitter::~SoftwareUpdaterDoricEmitter()
+001b2c44 W Doric::CameraCapabilities::~CameraCapabilities()
+001b2c44 W Doric::CameraCapabilities::~CameraCapabilities()
+001a088c t doric::(anonymous namespace)::close_socket(int)
+001990d0 t doric::(anonymous namespace)::intersection(std::set<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&, std::set<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&)
+00277928 r doric::(anonymous namespace)::SALUTATION
+001a6298 T doric::SocketIOHandler::disconnect()
+001a69d8 T doric::SocketIOHandler::input_ready()
+001a65a4 T doric::SocketIOHandler::handle_error(char const*, ...)
+001a6640 T doric::SocketIOHandler::output_ready()
+001a6b28 T doric::SocketIOHandler::request_output()
+001a6c1c T doric::SocketIOHandler::send(void const*, unsigned int)
+001a8100 T doric::SocketIOHandler::create(socklib::Listener&, std::function<void (void const*, unsigned int)>, std::function<void (char const*)>, std::function<void ()>, bool, ssl_ctx_st*)
+001a67e8 T doric::SocketIOHandler::connect(std::shared_ptr<doric::RegisteredDescriptor>)
+001a63d8 T doric::SocketIOHandler::SocketIOHandler(socklib::Listener&, std::function<void (void const*, unsigned int)>, std::function<void (char const*)>, std::function<void ()>)
+001a63d8 T doric::SocketIOHandler::SocketIOHandler(socklib::Listener&, std::function<void (void const*, unsigned int)>, std::function<void (char const*)>, std::function<void ()>)
+001a4f24 W doric::SocketIOHandler::~SocketIOHandler()
+001a6134 W doric::SocketIOHandler::~SocketIOHandler()
+001a6134 W doric::SocketIOHandler::~SocketIOHandler()
+001a05bc T doric::SocketTransport::disconnect()
+001a1580 T doric::SocketTransport::handle_error(char const*, ...)
+001a06a8 T doric::SocketTransport::data_received(void const*, unsigned int)
+001a0a70 T doric::SocketTransport::handle_error_(char const*)
+001a2a7c T doric::SocketTransport::socketConnected(std::shared_ptr<doric::RegisteredDescriptor>)
+001a062c T doric::SocketTransport::handle_disconnect()
+001a07f4 T doric::SocketTransport::send(void const*, unsigned int)
+001a0568 T doric::SocketTransport::connect(doric::TransportListener*)
+001a071c T doric::SocketTransport::onTimer()
+001a0d04 T doric::SocketTransport::setTimer(unsigned int)
+001a1008 T doric::SocketTransport::SocketTransport(socklib::Listener&, bool, ssl_ctx_st*)
+001a1008 T doric::SocketTransport::SocketTransport(socklib::Listener&, bool, ssl_ctx_st*)
+001a1524 T doric::SocketTransport::~SocketTransport()
+001a12d4 T doric::SocketTransport::~SocketTransport()
+001a12d4 T doric::SocketTransport::~SocketTransport()
+001a178c T doric::TcpClientTransport::connectImpl()
+001a1e00 T doric::TcpClientTransport::disconnectImpl()
+001a2d38 T doric::TcpClientTransport::connection_ready()
+001a1654 T doric::TcpClientTransport::TcpClientTransport(socklib::Listener&, netaddr::netaddr const&, ssl_ctx_st*)
+001a1654 T doric::TcpClientTransport::TcpClientTransport(socklib::Listener&, netaddr::netaddr const&, ssl_ctx_st*)
+001a5614 W doric::TcpClientTransport::~TcpClientTransport()
+001a5098 W doric::TcpClientTransport::~TcpClientTransport()
+001a5098 W doric::TcpClientTransport::~TcpClientTransport()
+001a1f34 T doric::TcpServerTransport::connectImpl()
+001a38e8 T doric::TcpServerTransport::client_ready()
+001a2560 T doric::TcpServerTransport::disconnectImpl()
+001a16e4 T doric::TcpServerTransport::TcpServerTransport(socklib::Listener&, netaddr::netaddr const&, ssl_ctx_st*)
+001a16e4 T doric::TcpServerTransport::TcpServerTransport(socklib::Listener&, netaddr::netaddr const&, ssl_ctx_st*)
+001a5848 W doric::TcpServerTransport::~TcpServerTransport()
+001a5464 W doric::TcpServerTransport::~TcpServerTransport()
+001a5464 W doric::TcpServerTransport::~TcpServerTransport()
+001b3bdc T doric::RegisteredDescriptor::disable_in()
+001b3df0 T doric::RegisteredDescriptor::enable_out(std::function<void (int)>)
+001b3c2c T doric::RegisteredDescriptor::disable_out()
+001b3a88 T doric::RegisteredDescriptor::close_with_retry(int)
+001b3d4c T doric::RegisteredDescriptor::enable_in(std::function<void (int)>)
+001b3c7c T doric::RegisteredDescriptor::RegisteredDescriptor(int, socklib::Listener&, std::function<void (int)>)
+001b3c7c T doric::RegisteredDescriptor::RegisteredDescriptor(int, socklib::Listener&, std::function<void (int)>)
+001b3af4 T doric::RegisteredDescriptor::~RegisteredDescriptor()
+001b3af4 T doric::RegisteredDescriptor::~RegisteredDescriptor()
+001a74f4 T doric::SecureSocketIOHandler::disconnect()
+001a8664 T doric::SecureSocketIOHandler::request_output()
+001a8760 T doric::SecureSocketIOHandler::ssl_process_read()
+001a8a4c T doric::SecureSocketIOHandler::ssl_process_write()
+001a79ac T doric::SecureSocketIOHandler::ssl_process_do_read()
+001a7c54 T doric::SecureSocketIOHandler::ssl_process_do_write()
+001a7890 T doric::SecureSocketIOHandler::check_and_log_ssl_errors(char const*, int)
+001a8384 T doric::SecureSocketIOHandler::connect(std::shared_ptr<doric::RegisteredDescriptor>)
+001a7f60 T doric::SecureSocketIOHandler::SecureSocketIOHandler(socklib::Listener&, bool, ssl_ctx_st*, std::function<void (void const*, unsigned int)>, std::function<void (char const*)>, std::function<void ()>)
+001a7f60 T doric::SecureSocketIOHandler::SecureSocketIOHandler(socklib::Listener&, bool, ssl_ctx_st*, std::function<void (void const*, unsigned int)>, std::function<void (char const*)>, std::function<void ()>)
+001a7830 T doric::SecureSocketIOHandler::~SecureSocketIOHandler()
+001a765c T doric::SecureSocketIOHandler::~SecureSocketIOHandler()
+001a765c T doric::SecureSocketIOHandler::~SecureSocketIOHandler()
+001a2ecc T doric::UnixDomainClientTransport::connectImpl()
+001a0bfc T doric::UnixDomainClientTransport::disconnectImpl()
+001a2be0 T doric::UnixDomainClientTransport::connection_ready()
+001a42ac T doric::UnixDomainClientTransport::UnixDomainClientTransport(socklib::Listener&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001a42ac T doric::UnixDomainClientTransport::UnixDomainClientTransport(socklib::Listener&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001a5724 W doric::UnixDomainClientTransport::~UnixDomainClientTransport()
+001a534c W doric::UnixDomainClientTransport::~UnixDomainClientTransport()
+001a534c W doric::UnixDomainClientTransport::~UnixDomainClientTransport()
+001a2680 T doric::UnixDomainServerTransport::connectImpl()
+001a34c4 T doric::UnixDomainServerTransport::client_ready()
+001a0afc T doric::UnixDomainServerTransport::disconnectImpl()
+001a4390 T doric::UnixDomainServerTransport::UnixDomainServerTransport(socklib::Listener&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001a4390 T doric::UnixDomainServerTransport::UnixDomainServerTransport(socklib::Listener&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001a5a04 W doric::UnixDomainServerTransport::~UnixDomainServerTransport()
+001a519c W doric::UnixDomainServerTransport::~UnixDomainServerTransport()
+001a519c W doric::UnixDomainServerTransport::~UnixDomainServerTransport()
+001979a8 T doric::Bus::canReceive(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+00197c90 T doric::Bus::disconnect()
+001975f8 T doric::Bus::sendPacket(doric::internal::Packet const&)
+00197a0c T doric::Bus::canTransmit(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+0019836c T doric::Bus::handleError(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+00197f04 T doric::Bus::startSession(std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, unsigned int> > > const&, std::map<unsigned int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > const&)
+00199a94 T doric::Bus::receivePacket(doric::internal::Packet&)
+00198f88 T doric::Bus::addReceiveType(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001987e4 T doric::Bus::transportError()
+00198df4 T doric::Bus::addLocalService(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, doric::internal::DoricSkeleton*)
+0019902c T doric::Bus::addTransmitType(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+00198298 T doric::Bus::sendIntroduction()
+00198a80 T doric::Bus::processInvocation(doric::internal::Packet&)
+00198938 T doric::Bus::processSalutation(unsigned char const*, unsigned int)
+00199bec T doric::Bus::transportReceived(void const*, unsigned int)
+00199458 T doric::Bus::processNegotiation(std::set<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&, std::set<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&)
+001999d0 T doric::Bus::processNegotiation(doric::internal::Packet&)
+001998d0 T doric::Bus::transportConnected()
+001978b4 T doric::Bus::removeLocalServices()
+00197e54 T doric::Bus::transportDisconnected()
+00198884 T doric::Bus::transportTimerElapsed()
+00197a70 T doric::Bus::connect(std::function<void ()>, std::function<void ()>, std::function<void ()>)
+001986a4 T doric::Bus::Bus(doric::Transport&)
+001986a4 T doric::Bus::Bus(doric::Transport&)
+00198648 T doric::Bus::~Bus()
+001983f4 T doric::Bus::~Bus()
+001983f4 T doric::Bus::~Bus()
+001b4134 T doric::internal::deserialize(doric::internal::Packet&, Doric::CameraConfig&)
+001b3a04 T doric::internal::deserialize(doric::internal::Packet&, Doric::CameraStatus&)
+001b43dc T doric::internal::deserialize(doric::internal::Packet&, Doric::SoftwareInfo&)
+001b3fb4 T doric::internal::deserialize(doric::internal::Packet&, Doric::FaceDetection&)
+001b42d8 T doric::internal::deserialize(doric::internal::Packet&, Doric::CameraPositionSet&)
+001b371c T doric::internal::deserialize(doric::internal::Packet&, Doric::CameraCapabilities&)
+001b35d4 T doric::internal::deserialize(doric::internal::Packet&, Doric::SourcePhysicalAddress&)
+0019bb5c T doric::internal::deserialize(doric::internal::Packet&, float&)
+0019baf0 T doric::internal::deserialize(doric::internal::Packet&, std::_Bit_reference)
+001ab8a8 W void doric::internal::deserialize<Doric::SoftwareInfo>(doric::internal::Packet&, std::vector<Doric::SoftwareInfo, std::allocator<Doric::SoftwareInfo> >&)
+0019bbac T std::vector<unsigned char, std::allocator<unsigned char> > doric::internal::deserialize<std::vector<unsigned char, std::allocator<unsigned char> > >(doric::internal::Packet&)
+001b3420 W void doric::internal::deserialize<bool>(doric::internal::Packet&, std::vector<bool, std::allocator<bool> >&)
+001a73a4 T doric::internal::DoricSkeleton::endSession()
+001a7230 T doric::internal::DoricSkeleton::setSession(std::shared_ptr<doric::internal::Session>)
+0019acb8 T doric::internal::IncompleteData::IncompleteData()
+0019acb8 T doric::internal::IncompleteData::IncompleteData()
+0019c60c W doric::internal::IncompleteData::~IncompleteData()
+0019c5a8 W doric::internal::IncompleteData::~IncompleteData()
+0019c5a8 W doric::internal::IncompleteData::~IncompleteData()
+001b0c60 W doric::internal::DoricTypeTraits<Doric::HalleyObserver, void>::createStub(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+001ab2d0 W doric::internal::DoricTypeTraits<Doric::SoftwareUpdateObserver, void>::createStub(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+001b12dc T doric::internal::HalleyObserverStub::on_position(int, int, int, int)
+001b0f78 T doric::internal::HalleyObserverStub::on_camera_ptod(float, float, float, float)
+001b1858 T doric::internal::HalleyObserverStub::on_capabilities(Doric::CameraCapabilities const&)
+001b1120 T doric::internal::HalleyObserverStub::on_invalid_gain()
+001b13b0 T doric::internal::HalleyObserverStub::on_video_format(int)
+001b1608 T doric::internal::HalleyObserverStub::on_motion_report(std::vector<bool, std::allocator<bool> > const&)
+001b11b4 T doric::internal::HalleyObserverStub::on_config_complete()
+001b1248 T doric::internal::HalleyObserverStub::on_power_on_complete()
+001b1454 T doric::internal::HalleyObserverStub::on_camera_malfunction(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, bool)
+001b1710 T doric::internal::HalleyObserverStub::on_source_physical_address(Doric::SourcePhysicalAddress const&)
+001b104c T doric::internal::HalleyObserverStub::on_converted_preset_motor_positions_to_angles_and_zoom(float, float, float, float)
+001b18fc T doric::internal::HalleyObserverStub::on_ir(unsigned char)
+001b1518 T doric::internal::HalleyObserverStub::on_faces(std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> > const&)
+001b17b4 T doric::internal::HalleyObserverStub::on_status(Doric::CameraStatus const&)
+001b1bf4 T doric::internal::HalleyObserverStub::HalleyObserverStub(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+001b1bf4 T doric::internal::HalleyObserverStub::HalleyObserverStub(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+001b26b0 W doric::internal::HalleyObserverStub::~HalleyObserverStub()
+001b2410 W doric::internal::HalleyObserverStub::~HalleyObserverStub()
+001b2410 W doric::internal::HalleyObserverStub::~HalleyObserverStub()
+001a9600 T doric::internal::SoftwareUpdaterStub::end_upload(int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001a9488 T doric::internal::SoftwareUpdaterStub::start_upload(int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int)
+001a954c T doric::internal::SoftwareUpdaterStub::upload_chunk(int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001a90c8 T doric::internal::SoftwareUpdaterStub::check_upgrade(std::vector<Doric::SoftwareInfo, std::allocator<Doric::SoftwareInfo> > const&)
+001a93e4 T doric::internal::SoftwareUpdaterStub::start_install(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001a929c T doric::internal::SoftwareUpdaterStub::pause_download(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001a91b8 T doric::internal::SoftwareUpdaterStub::start_download(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001a9340 T doric::internal::SoftwareUpdaterStub::resume_download(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001a9ac8 T doric::internal::SoftwareUpdaterStub::subscribe(std::shared_ptr<Doric::SoftwareUpdateObserver>)
+001a9908 T doric::internal::SoftwareUpdaterStub::SoftwareUpdaterStub(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+001a9908 T doric::internal::SoftwareUpdaterStub::SoftwareUpdaterStub(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+001aaa04 W doric::internal::SoftwareUpdaterStub::~SoftwareUpdaterStub()
+001aaca4 W doric::internal::SoftwareUpdaterStub::~SoftwareUpdaterStub()
+001aaca4 W doric::internal::SoftwareUpdaterStub::~SoftwareUpdaterStub()
+001ae85c T doric::internal::HalleyControllerStub::focus_near(int)
+001ad910 T doric::internal::HalleyControllerStub::focus_stop()
+001ad504 T doric::internal::HalleyControllerStub::get_status()
+001ae254 T doric::internal::HalleyControllerStub::ramp_right(int)
+001ad87c T doric::internal::HalleyControllerStub::zoom_reset()
+001ad9a4 T doric::internal::HalleyControllerStub::focus_reset()
+001ade90 T doric::internal::HalleyControllerStub::hunter_crop(int, int, int, int)
+001ad598 T doric::internal::HalleyControllerStub::get_position()
+001ad6c0 T doric::internal::HalleyControllerStub::ramp_pt_stop()
+001ae440 T doric::internal::HalleyControllerStub::ramp_up_left(int, int)
+001ae714 T doric::internal::HalleyControllerStub::ramp_zoom_in(int)
+001ad20c T doric::internal::HalleyControllerStub::set_call_led(Doric::CameraCallLedState)
+001ae9a4 T doric::internal::HalleyControllerStub::focus_logging(int)
+001aea48 T doric::internal::HalleyControllerStub::osd_show_text(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int, int, int, int)
+001ae4f8 T doric::internal::HalleyControllerStub::ramp_up_right(int, int)
+001ae7b8 T doric::internal::HalleyControllerStub::ramp_zoom_out(int)
+001ad754 T doric::internal::HalleyControllerStub::pan_tilt_reset()
+001ae5ac T doric::internal::HalleyControllerStub::ramp_down_left(int, int)
+001ad7e8 T doric::internal::HalleyControllerStub::ramp_zoom_stop()
+001ae048 T doric::internal::HalleyControllerStub::set_system_led(int)
+001adf64 T doric::internal::HalleyControllerStub::osd_draw_square(int, int, int, int, bool)
+001ae660 T doric::internal::HalleyControllerStub::ramp_down_right(int, int)
+001ad62c T doric::internal::HalleyControllerStub::get_capabilities()
+001ad050 T doric::internal::HalleyControllerStub::enable_hunter_mode()
+001ada38 T doric::internal::HalleyControllerStub::focus_trigger_auto()
+001adcc8 T doric::internal::HalleyControllerStub::set_focus_distance(float)
+001ad0e4 T doric::internal::HalleyControllerStub::disable_hunter_mode()
+001ad3dc T doric::internal::HalleyControllerStub::start_facedetection()
+001ad2b4 T doric::internal::HalleyControllerStub::enable_speakertrack_mode()
+001adbf4 T doric::internal::HalleyControllerStub::pan_tilt_optical_digital(float, float, float, float)
+001ad348 T doric::internal::HalleyControllerStub::disable_speakertrack_mode()
+001add6c T doric::internal::HalleyControllerStub::pan_tilt_optical_digital_step(bool, int, bool, int, bool, int, bool, int)
+001ae0ec T doric::internal::HalleyControllerStub::convert_preset_motor_positions_to_angles_and_zoom(int, int, int)
+001ad470 T doric::internal::HalleyControllerStub::reboot()
+001ae2f8 T doric::internal::HalleyControllerStub::ramp_up(int)
+001adacc T doric::internal::HalleyControllerStub::power_on()
+001aebd0 T doric::internal::HalleyControllerStub::set_ptzf(Doric::CameraPositionSet const&)
+001aeb2c T doric::internal::HalleyControllerStub::configure(Doric::CameraConfig const&)
+001ae900 T doric::internal::HalleyControllerStub::focus_far(int)
+001ad178 T doric::internal::HalleyControllerStub::osd_clear()
+001adb60 T doric::internal::HalleyControllerStub::power_off()
+001ae39c T doric::internal::HalleyControllerStub::ramp_down(int)
+001ae1b0 T doric::internal::HalleyControllerStub::ramp_left(int)
+001afd50 T doric::internal::HalleyControllerStub::subscribe(std::shared_ptr<Doric::HalleyObserver>)
+001aeec8 T doric::internal::HalleyControllerStub::HalleyControllerStub(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+001aeec8 T doric::internal::HalleyControllerStub::HalleyControllerStub(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+001b06cc W doric::internal::HalleyControllerStub::~HalleyControllerStub()
+001b042c W doric::internal::HalleyControllerStub::~HalleyControllerStub()
+001b042c W doric::internal::HalleyControllerStub::~HalleyControllerStub()
+001b19a0 T doric::internal::typeIdHalleyObserver[abi:cxx11]()
+001a96b4 T doric::internal::typeIdSoftwareUpdater[abi:cxx11]()
+001b1db4 T doric::internal::HalleyObserverSkeleton::dispatch(doric::internal::Packet&)
+001b1a2c T doric::internal::HalleyObserverSkeleton::HalleyObserverSkeleton(std::shared_ptr<Doric::HalleyObserver>)
+001b1a2c T doric::internal::HalleyObserverSkeleton::HalleyObserverSkeleton(std::shared_ptr<Doric::HalleyObserver>)
+001b2a20 W doric::internal::HalleyObserverSkeleton::~HalleyObserverSkeleton()
+001b2808 W doric::internal::HalleyObserverSkeleton::~HalleyObserverSkeleton()
+001b2808 W doric::internal::HalleyObserverSkeleton::~HalleyObserverSkeleton()
+001aec74 T doric::internal::typeIdHalleyController[abi:cxx11]()
+001a9f88 T doric::internal::SoftwareUpdaterSkeleton::dispatch(doric::internal::Packet&)
+001a9740 T doric::internal::SoftwareUpdaterSkeleton::SoftwareUpdaterSkeleton(std::shared_ptr<Doric::SoftwareUpdater>)
+001a9740 T doric::internal::SoftwareUpdaterSkeleton::SoftwareUpdaterSkeleton(std::shared_ptr<Doric::SoftwareUpdater>)
+001ab008 W doric::internal::SoftwareUpdaterSkeleton::~SoftwareUpdaterSkeleton()
+001aadf0 W doric::internal::SoftwareUpdaterSkeleton::~SoftwareUpdaterSkeleton()
+001aadf0 W doric::internal::SoftwareUpdaterSkeleton::~SoftwareUpdaterSkeleton()
+001af088 T doric::internal::HalleyControllerSkeleton::dispatch(doric::internal::Packet&)
+001aed00 T doric::internal::HalleyControllerSkeleton::HalleyControllerSkeleton(std::shared_ptr<Doric::HalleyController>)
+001aed00 T doric::internal::HalleyControllerSkeleton::HalleyControllerSkeleton(std::shared_ptr<Doric::HalleyController>)
+001b0a3c W doric::internal::HalleyControllerSkeleton::~HalleyControllerSkeleton()
+001b0824 W doric::internal::HalleyControllerSkeleton::~HalleyControllerSkeleton()
+001b0824 W doric::internal::HalleyControllerSkeleton::~HalleyControllerSkeleton()
+001abbfc T doric::internal::SoftwareUpdateObserverStub::on_subscribe(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001ac1c4 T doric::internal::SoftwareUpdateObserverStub::on_chunk_stored(int)
+001abfb8 T doric::internal::SoftwareUpdateObserverStub::on_install_failed(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001ac05c T doric::internal::SoftwareUpdateObserverStub::on_download_failed(int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, int)
+001abe70 T doric::internal::SoftwareUpdateObserverStub::on_download_paused(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001abf14 T doric::internal::SoftwareUpdateObserverStub::on_download_resumed(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001ac120 T doric::internal::SoftwareUpdateObserverStub::on_install_progress(int)
+001abca0 T doric::internal::SoftwareUpdateObserverStub::do_upgrade_peripheral()
+001abd34 T doric::internal::SoftwareUpdateObserverStub::on_download_succeeded()
+001abdc8 T doric::internal::SoftwareUpdateObserverStub::on_verification_failed(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+001ac4bc T doric::internal::SoftwareUpdateObserverStub::SoftwareUpdateObserverStub(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+001ac4bc T doric::internal::SoftwareUpdateObserverStub::SoftwareUpdateObserverStub(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+001ac828 W doric::internal::SoftwareUpdateObserverStub::~SoftwareUpdateObserverStub()
+001acac8 W doric::internal::SoftwareUpdateObserverStub::~SoftwareUpdateObserverStub()
+001acac8 W doric::internal::SoftwareUpdateObserverStub::~SoftwareUpdateObserverStub()
+001ac268 T doric::internal::typeIdSoftwareUpdateObserver[abi:cxx11]()
+001ab9b4 T doric::internal::SoftwareUpdateObserverSkeleton::dispatch(doric::internal::Packet&)
+001ac2f4 T doric::internal::SoftwareUpdateObserverSkeleton::SoftwareUpdateObserverSkeleton(std::shared_ptr<Doric::SoftwareUpdateObserver>)
+001ac2f4 T doric::internal::SoftwareUpdateObserverSkeleton::SoftwareUpdateObserverSkeleton(std::shared_ptr<Doric::SoftwareUpdateObserver>)
+001ace2c W doric::internal::SoftwareUpdateObserverSkeleton::~SoftwareUpdateObserverSkeleton()
+001acc14 W doric::internal::SoftwareUpdateObserverSkeleton::~SoftwareUpdateObserverSkeleton()
+001acc14 W doric::internal::SoftwareUpdateObserverSkeleton::~SoftwareUpdateObserverSkeleton()
+0019c1ac T doric::internal::Packet::serialize_int(int)
+0019bc4c T doric::internal::Packet::serialize_bool(bool)
+0019bbfc T doric::internal::Packet::serialize_char(char)
+0019b4e8 T doric::internal::Packet::deserialize_int()
+0019bd7c T doric::internal::Packet::serialize_float(float)
+0019b6e0 T doric::internal::Packet::deserialize_bool()
+0019b698 T doric::internal::Packet::deserialize_char()
+0019c3f8 T doric::internal::Packet::serialize_string(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+0019b98c T doric::internal::Packet::deserialize_float()
+0019bce4 T doric::internal::Packet::serialize_int32_t(int)
+0019b2f8 T doric::internal::Packet::serialize_uint8_t(unsigned char)
+0019b78c T doric::internal::Packet::deserialize_string[abi:cxx11]()
+0019c314 T doric::internal::Packet::serialize_unsigned(unsigned int)
+0019b8c0 T doric::internal::Packet::deserialize_int32_t()
+0019b5f8 T doric::internal::Packet::deserialize_uint8_t()
+0019c468 T doric::internal::Packet::serialize_stringset(std::set<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&)
+0019b3f4 T doric::internal::Packet::deserialize_unsigned()
+0019be10 T doric::internal::Packet::deserialize_stringset[abi:cxx11]()
+0019c4ec T doric::internal::Packet::serialize_vector_uint8(std::vector<unsigned char, std::allocator<unsigned char> > const&)
+0019b9d4 T doric::internal::Packet::deserialize_vector_uint8()
+0019c0d8 T doric::internal::Packet::append(void const*, unsigned int)
+0019c13c T doric::internal::Packet::append(doric::internal::Packet const&)
+0019afcc T doric::internal::Packet::readRaw(unsigned int)
+0019b0dc T doric::internal::Packet::eraseHead()
+0019ae3c T doric::internal::Packet::Packet(void const*, unsigned int)
+0019ad80 T doric::internal::Packet::Packet(std::vector<unsigned char, std::allocator<unsigned char> > const&)
+0019ad28 T doric::internal::Packet::Packet()
+0019ae3c T doric::internal::Packet::Packet(void const*, unsigned int)
+0019ad80 T doric::internal::Packet::Packet(std::vector<unsigned char, std::allocator<unsigned char> > const&)
+0019ad28 T doric::internal::Packet::Packet()
+0019dcf8 T doric::internal::Session::addService(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, doric::internal::DoricSkeleton*)
+0019d544 T doric::internal::Session::endSession()
+0019dd44 T doric::internal::Session::addSkeleton(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, doric::internal::DoricSkeleton*)
+0019d798 T doric::internal::Session::addSkeleton(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, doric::internal::DoricSkeleton*, bool)
+0019dfe0 T doric::internal::Session::create(std::function<void (doric::internal::Packet const&)>, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, unsigned int> > > const&, std::map<unsigned int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > const&, std::vector<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, doric::internal::DoricSkeleton*>, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, doric::internal::DoricSkeleton*> > > const&)
+0019e22c T doric::internal::Session::getStub(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned int, std::function<doric::internal::DoricStub* (std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)>)
+0019dd90 T doric::internal::Session::Session(std::function<void (doric::internal::Packet const&)>, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, unsigned int> > > const&, std::map<unsigned int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > const&)
+0019dd90 T doric::internal::Session::Session(std::function<void (doric::internal::Packet const&)>, std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, unsigned int> > > const&, std::map<unsigned int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > const&)
+0019d680 T doric::internal::Session::~Session()
+0019d680 T doric::internal::Session::~Session()
+001a6fc8 T doric::internal::DoricStub::endSession()
+001a7118 T doric::internal::DoricStub::startMessage()
+001a7198 T doric::internal::DoricStub::send(doric::internal::Packet const&)
+001a6f14 T doric::internal::DoricStub::DoricStub(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+001a6f14 T doric::internal::DoricStub::DoricStub(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+0019edac W doric::internal::DoricStub::~DoricStub()
+0019ecb0 W doric::internal::DoricStub::~DoricStub()
+0019ecb0 W doric::internal::DoricStub::~DoricStub()
+001b4038 T doric::internal::serialize(doric::internal::Packet&, Doric::CameraConfig const&)
+001b3980 T doric::internal::serialize(doric::internal::Packet&, Doric::CameraStatus const&)
+001b4380 T doric::internal::serialize(doric::internal::Packet&, Doric::SoftwareInfo const&)
+001b3f30 T doric::internal::serialize(doric::internal::Packet&, Doric::FaceDetection const&)
+001b4230 T doric::internal::serialize(doric::internal::Packet&, Doric::CameraPositionSet const&)
+001b364c T doric::internal::serialize(doric::internal::Packet&, Doric::CameraCapabilities const&)
+001b355c T doric::internal::serialize(doric::internal::Packet&, Doric::SourcePhysicalAddress const&)
+0019c560 T doric::internal::serialize(doric::internal::Packet&, std::vector<unsigned char, std::allocator<unsigned char> > const&)
+0019bdc4 T doric::internal::serialize(doric::internal::Packet&, float const&)
+0019bc9c T doric::internal::serialize(doric::internal::Packet&, bool)
+001a6ecc T doric::Transport::setTimer(unsigned int)
+00186348 T HalleyDoricServer::in_motion() const
+001a1604 T doric::SocketTransport::isDisconnected() const
+001b3b94 T doric::RegisteredDescriptor::fd() const
+001b2270 W doric::internal::DoricSkeletonBase<Doric::HalleyObserver>::targetObject() const
+001aa858 W doric::internal::DoricSkeletonBase<Doric::SoftwareUpdater>::targetObject() const
+001b028c W doric::internal::DoricSkeletonBase<Doric::HalleyController>::targetObject() const
+001ac67c W doric::internal::DoricSkeletonBase<Doric::SoftwareUpdateObserver>::targetObject() const
+0019aeec T doric::internal::Packet::data() const
+0019b174 T doric::internal::Packet::dump() const
+0019af34 T doric::internal::Packet::size() const
+0019af84 T doric::internal::Packet::bytesRead() const
+0019d3a4 T doric::internal::Session::canReceive(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) const
+0019d44c T doric::internal::Session::canTransmit(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) const
+0019d14c T doric::internal::Session::getSkeleton(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned int) const
+0019d264 T doric::internal::Session::getSkeleton(unsigned int, unsigned int) const
+0019d310 T doric::internal::Session::getSkeletonId(void const*) const
+001a6e84 T doric::Transport::canReceive() const
+001a6e84 T doric::Transport::canSend() const
+001b0210 W std::_Function_base::_Base_manager<doric::internal::HalleyObserverStub* (*)(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)>::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+001aa7dc W std::_Function_base::_Base_manager<doric::internal::SoftwareUpdateObserverStub* (*)(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)>::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+0018c1e8 W std::_Function_base::_Base_manager<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, camera_malfunction, bool))(camera_malfunction, bool)> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+0018bfbc W std::_Function_base::_Base_manager<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, Doric::SourcePhysicalAddress))(Doric::SourcePhysicalAddress const&)> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+0018c458 W std::_Function_base::_Base_manager<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> >))(std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> > const&)> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+0018df4c W std::_Function_base::_Base_manager<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, std::vector<bool, std::allocator<bool> >))(std::vector<bool, std::allocator<bool> > const&)> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+0018c2ac W std::_Function_base::_Base_manager<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, bool, int, bool, int, bool, int, bool, int))(bool, int, bool, int, bool, int, bool, int)> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+0018c134 W std::_Function_base::_Base_manager<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, unsigned char))(unsigned char)> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+0018c080 W std::_Function_base::_Base_manager<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, int))(int)> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+0018bef8 W std::_Function_base::_Base_manager<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, int, int))(int, int)> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+0018be44 W std::_Function_base::_Base_manager<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*))()> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+001a6d18 W std::_Function_base::_Base_manager<std::_Bind<void (doric::SocketIOHandler::*(doric::SocketIOHandler*))()> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+001a4a7c W std::_Function_base::_Base_manager<std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*, std::_Placeholder<1>))(char const*)> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+001a49c8 W std::_Function_base::_Base_manager<std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*, std::_Placeholder<1>, std::_Placeholder<2>))(void const*, unsigned int)> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+001a4b30 W std::_Function_base::_Base_manager<std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*))()> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+001a4be4 W std::_Function_base::_Base_manager<std::_Bind<void (doric::TcpClientTransport::*(doric::TcpClientTransport*))()> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+001a4c98 W std::_Function_base::_Base_manager<std::_Bind<void (doric::TcpServerTransport::*(doric::TcpServerTransport*))()> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+001a8e24 W std::_Function_base::_Base_manager<std::_Bind<void (doric::SecureSocketIOHandler::*(doric::SecureSocketIOHandler*))()> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+001a4d4c W std::_Function_base::_Base_manager<std::_Bind<void (doric::UnixDomainClientTransport::*(doric::UnixDomainClientTransport*))()> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+001a4e00 W std::_Function_base::_Base_manager<std::_Bind<void (doric::UnixDomainServerTransport::*(doric::UnixDomainServerTransport*))()> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+00199df4 W std::_Function_base::_Base_manager<std::_Bind<void (doric::Bus::*(doric::Bus*, std::_Placeholder<1>))(doric::internal::Packet const&)> >::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+001a0788 t std::_Function_base::_Base_manager<doric::SocketTransport::setTimer(unsigned int)::{lambda(int)#1}>::_M_manager(std::_Any_data&, std::_Any_data const&, std::_Manager_operation)
+0019ebc4 W std::_Sp_counted_ptr<doric::internal::Session*, (__gnu_cxx::_Lock_policy)1>::_M_destroy()
+0019f3a4 W std::_Sp_counted_ptr<doric::internal::Session*, (__gnu_cxx::_Lock_policy)1>::_M_dispose()
+0019eb28 W std::_Sp_counted_ptr<doric::internal::Session*, (__gnu_cxx::_Lock_policy)1>::_M_get_deleter(std::type_info const&)
+0019eb70 W std::_Sp_counted_ptr<doric::internal::Session*, (__gnu_cxx::_Lock_policy)1>::~_Sp_counted_ptr()
+0019ea9c W std::_Sp_counted_ptr<doric::internal::Session*, (__gnu_cxx::_Lock_policy)1>::~_Sp_counted_ptr()
+0019ea9c W std::_Sp_counted_ptr<doric::internal::Session*, (__gnu_cxx::_Lock_policy)1>::~_Sp_counted_ptr()
+0019ec64 W std::_Sp_counted_ptr<doric::internal::DoricStub*, (__gnu_cxx::_Lock_policy)1>::_M_destroy()
+0019eeb4 W std::_Sp_counted_ptr<doric::internal::DoricStub*, (__gnu_cxx::_Lock_policy)1>::_M_dispose()
+0019eae0 W std::_Sp_counted_ptr<doric::internal::DoricStub*, (__gnu_cxx::_Lock_policy)1>::_M_get_deleter(std::type_info const&)
+0019ec10 W std::_Sp_counted_ptr<doric::internal::DoricStub*, (__gnu_cxx::_Lock_policy)1>::~_Sp_counted_ptr()
+0019ea58 W std::_Sp_counted_ptr<doric::internal::DoricStub*, (__gnu_cxx::_Lock_policy)1>::~_Sp_counted_ptr()
+0019ea58 W std::_Sp_counted_ptr<doric::internal::DoricStub*, (__gnu_cxx::_Lock_policy)1>::~_Sp_counted_ptr()
+001b0e08 W std::_Function_handler<doric::internal::DoricStub* (std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int), doric::internal::HalleyObserverStub* (*)(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)>::_M_invoke(std::_Any_data const&, std::shared_ptr<doric::internal::Session>&&, unsigned int&&, unsigned int&&)
+001ab478 W std::_Function_handler<doric::internal::DoricStub* (std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int), doric::internal::SoftwareUpdateObserverStub* (*)(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)>::_M_invoke(std::_Any_data const&, std::shared_ptr<doric::internal::Session>&&, unsigned int&&, unsigned int&&)
+001a4478 W std::_Function_handler<void (char const*), std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*, std::_Placeholder<1>))(char const*)> >::_M_invoke(std::_Any_data const&, char const*&&)
+001a4eb4 W std::_Function_handler<void (void const*, unsigned int), std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*, std::_Placeholder<1>, std::_Placeholder<2>))(void const*, unsigned int)> >::_M_invoke(std::_Any_data const&, void const*&&, unsigned int&&)
+00199d3c W std::_Function_handler<void (doric::internal::Packet const&), std::_Bind<void (doric::Bus::*(doric::Bus*, std::_Placeholder<1>))(doric::internal::Packet const&)> >::_M_invoke(std::_Any_data const&, doric::internal::Packet const&)
+001a6cb0 W std::_Function_handler<void (int), std::_Bind<void (doric::SocketIOHandler::*(doric::SocketIOHandler*))()> >::_M_invoke(std::_Any_data const&, int&&)
+001a454c W std::_Function_handler<void (int), std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*))()> >::_M_invoke(std::_Any_data const&, int&&)
+001a45b4 W std::_Function_handler<void (int), std::_Bind<void (doric::TcpClientTransport::*(doric::TcpClientTransport*))()> >::_M_invoke(std::_Any_data const&, int&&)
+001a461c W std::_Function_handler<void (int), std::_Bind<void (doric::TcpServerTransport::*(doric::TcpServerTransport*))()> >::_M_invoke(std::_Any_data const&, int&&)
+001a8dbc W std::_Function_handler<void (int), std::_Bind<void (doric::SecureSocketIOHandler::*(doric::SecureSocketIOHandler*))()> >::_M_invoke(std::_Any_data const&, int&&)
+001a4684 W std::_Function_handler<void (int), std::_Bind<void (doric::UnixDomainClientTransport::*(doric::UnixDomainClientTransport*))()> >::_M_invoke(std::_Any_data const&, int&&)
+001a46ec W std::_Function_handler<void (int), std::_Bind<void (doric::UnixDomainServerTransport::*(doric::UnixDomainServerTransport*))()> >::_M_invoke(std::_Any_data const&, int&&)
+001a0840 t std::_Function_handler<void (int), doric::SocketTransport::setTimer(unsigned int)::{lambda(int)#1}>::_M_invoke(std::_Any_data const&, int&&)
+0018c3e8 W std::_Function_handler<void (), std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, camera_malfunction, bool))(camera_malfunction, bool)> >::_M_invoke(std::_Any_data const&)
+0018b018 W std::_Function_handler<void (), std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, Doric::SourcePhysicalAddress))(Doric::SourcePhysicalAddress const&)> >::_M_invoke(std::_Any_data const&)
+0018af40 W std::_Function_handler<void (), std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> >))(std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> > const&)> >::_M_invoke(std::_Any_data const&)
+0018afac W std::_Function_handler<void (), std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, std::vector<bool, std::allocator<bool> >))(std::vector<bool, std::allocator<bool> > const&)> >::_M_invoke(std::_Any_data const&)
+0018b15c W std::_Function_handler<void (), std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, bool, int, bool, int, bool, int, bool, int))(bool, int, bool, int, bool, int, bool, int)> >::_M_invoke(std::_Any_data const&)
+0018b0f0 W std::_Function_handler<void (), std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, unsigned char))(unsigned char)> >::_M_invoke(std::_Any_data const&)
+0018b084 W std::_Function_handler<void (), std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, int))(int)> >::_M_invoke(std::_Any_data const&)
+0018c378 W std::_Function_handler<void (), std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, int, int))(int, int)> >::_M_invoke(std::_Any_data const&)
+0018aed8 W std::_Function_handler<void (), std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*))()> >::_M_invoke(std::_Any_data const&)
+001a44e4 W std::_Function_handler<void (), std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*))()> >::_M_invoke(std::_Any_data const&)
+001924e8 W std::_Sp_counted_ptr_inplace<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter, std::allocator<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter>, (__gnu_cxx::_Lock_policy)1>::_M_destroy()
+00192f6c W std::_Sp_counted_ptr_inplace<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter, std::allocator<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter>, (__gnu_cxx::_Lock_policy)1>::_M_dispose()
+0019235c W std::_Sp_counted_ptr_inplace<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter, std::allocator<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter>, (__gnu_cxx::_Lock_policy)1>::_M_get_deleter(std::type_info const&)
+00192494 W std::_Sp_counted_ptr_inplace<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter, std::allocator<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter>, (__gnu_cxx::_Lock_policy)1>::~_Sp_counted_ptr_inplace()
+00192268 W std::_Sp_counted_ptr_inplace<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter, std::allocator<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter>, (__gnu_cxx::_Lock_policy)1>::~_Sp_counted_ptr_inplace()
+00192268 W std::_Sp_counted_ptr_inplace<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter, std::allocator<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter>, (__gnu_cxx::_Lock_policy)1>::~_Sp_counted_ptr_inplace()
+001a4980 W std::_Sp_counted_ptr_inplace<doric::RegisteredDescriptor, std::allocator<doric::RegisteredDescriptor>, (__gnu_cxx::_Lock_policy)1>::_M_destroy()
+001a48b8 W std::_Sp_counted_ptr_inplace<doric::RegisteredDescriptor, std::allocator<doric::RegisteredDescriptor>, (__gnu_cxx::_Lock_policy)1>::_M_dispose()
+001a4904 W std::_Sp_counted_ptr_inplace<doric::RegisteredDescriptor, std::allocator<doric::RegisteredDescriptor>, (__gnu_cxx::_Lock_policy)1>::_M_get_deleter(std::type_info const&)
+001a4864 W std::_Sp_counted_ptr_inplace<doric::RegisteredDescriptor, std::allocator<doric::RegisteredDescriptor>, (__gnu_cxx::_Lock_policy)1>::~_Sp_counted_ptr_inplace()
+001a4820 W std::_Sp_counted_ptr_inplace<doric::RegisteredDescriptor, std::allocator<doric::RegisteredDescriptor>, (__gnu_cxx::_Lock_policy)1>::~_Sp_counted_ptr_inplace()
+001a4820 W std::_Sp_counted_ptr_inplace<doric::RegisteredDescriptor, std::allocator<doric::RegisteredDescriptor>, (__gnu_cxx::_Lock_policy)1>::~_Sp_counted_ptr_inplace()
+001ab5e8 W std::vector<Doric::SoftwareInfo, std::allocator<Doric::SoftwareInfo> >::_M_default_append(unsigned int)
+001ab22c W std::vector<Doric::SoftwareInfo, std::allocator<Doric::SoftwareInfo> >::~vector()
+001ab22c W std::vector<Doric::SoftwareInfo, std::allocator<Doric::SoftwareInfo> >::~vector()
+001b2cb8 W std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> >::_M_default_append(unsigned int)
+0018e304 W void std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> >::_M_realloc_insert<Doric::FaceDetection>(__gnu_cxx::__normal_iterator<Doric::FaceDetection*, std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> > >, Doric::FaceDetection&&)
+0019f420 W void std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> >::_M_realloc_insert<doric::internal::DoricSkeleton* const&>(__gnu_cxx::__normal_iterator<doric::internal::DoricSkeleton**, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > >, doric::internal::DoricSkeleton* const&)
+0019a4c4 W void std::vector<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, doric::internal::DoricSkeleton*>, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, doric::internal::DoricSkeleton*> > >::_M_realloc_insert<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, doric::internal::DoricSkeleton*&>(__gnu_cxx::__normal_iterator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, doric::internal::DoricSkeleton*>*, std::vector<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, doric::internal::DoricSkeleton*>, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, doric::internal::DoricSkeleton*> > > >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, doric::internal::DoricSkeleton*&)
+0019f79c W std::_Rb_tree_iterator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > > > std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > >, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > > > >::_M_emplace_hint_unique<std::piecewise_construct_t const&, std::tuple<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>, std::tuple<> >(std::_Rb_tree_const_iterator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > > >, std::piecewise_construct_t const&, std::tuple<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>&&, std::tuple<>&&)
+0019f550 W std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > >, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > > > >::_M_get_insert_unique_pos(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)
+0019f180 W std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > >, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > > > >::_M_erase(std::_Rb_tree_node<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, std::vector<doric::internal::DoricSkeleton*, std::allocator<doric::internal::DoricSkeleton*> > > >*)
+001a003c W std::_Rb_tree_iterator<std::pair<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const, std::shared_ptr<doric::internal::DoricStub> > > std::_Rb_tree<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int>, std::pair<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const, std::shared_ptr<doric::internal::DoricStub> >, std::_Select1st<std::pair<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const, std::shared_ptr<doric::internal::DoricStub> > >, std::less<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> >, std::allocator<std::pair<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const, std::shared_ptr<doric::internal::DoricStub> > > >::_M_emplace_hint_unique<std::piecewise_construct_t const&, std::tuple<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const&>, std::tuple<> >(std::_Rb_tree_const_iterator<std::pair<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const, std::shared_ptr<doric::internal::DoricStub> > >, std::piecewise_construct_t const&, std::tuple<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const&>&&, std::tuple<>&&)
+0019fe34 W std::_Rb_tree<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int>, std::pair<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const, std::shared_ptr<doric::internal::DoricStub> >, std::_Select1st<std::pair<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const, std::shared_ptr<doric::internal::DoricStub> > >, std::less<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> >, std::allocator<std::pair<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const, std::shared_ptr<doric::internal::DoricStub> > > >::_M_get_insert_unique_pos(std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const&)
+0019f284 W std::_Rb_tree<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int>, std::pair<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const, std::shared_ptr<doric::internal::DoricStub> >, std::_Select1st<std::pair<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const, std::shared_ptr<doric::internal::DoricStub> > >, std::less<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> >, std::allocator<std::pair<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const, std::shared_ptr<doric::internal::DoricStub> > > >::_M_erase(std::_Rb_tree_node<std::pair<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, unsigned int> const, std::shared_ptr<doric::internal::DoricStub> > >*)
+0019f0e4 W std::function<void (doric::internal::Packet const&)>::function(std::function<void (doric::internal::Packet const&)> const&)
+0019f0e4 W std::function<void (doric::internal::Packet const&)>::function(std::function<void (doric::internal::Packet const&)> const&)
+001a6dcc W std::function<void (int)>::function<std::_Bind<void (doric::SocketIOHandler::*(doric::SocketIOHandler*))()>, void, void>(std::_Bind<void (doric::SocketIOHandler::*(doric::SocketIOHandler*))()>)
+001a5bc0 W std::function<void (int)>::function<std::_Bind<void (doric::TcpClientTransport::*(doric::TcpClientTransport*))()>, void, void>(std::_Bind<void (doric::TcpClientTransport::*(doric::TcpClientTransport*))()>)
+001a5e30 W std::function<void (int)>::function<std::_Bind<void (doric::TcpServerTransport::*(doric::TcpServerTransport*))()>, void, void>(std::_Bind<void (doric::TcpServerTransport::*(doric::TcpServerTransport*))()>)
+001a9010 W std::function<void (int)>::function<std::_Bind<void (doric::SecureSocketIOHandler::*(doric::SecureSocketIOHandler*))()>, void, void>(std::_Bind<void (doric::SecureSocketIOHandler::*(doric::SecureSocketIOHandler*))()>)
+001a5fc4 W std::function<void (int)>::function<std::_Bind<void (doric::UnixDomainClientTransport::*(doric::UnixDomainClientTransport*))()>, void, void>(std::_Bind<void (doric::UnixDomainClientTransport::*(doric::UnixDomainClientTransport*))()>)
+001a607c W std::function<void (int)>::function<std::_Bind<void (doric::UnixDomainServerTransport::*(doric::UnixDomainServerTransport*))()>, void, void>(std::_Bind<void (doric::UnixDomainServerTransport::*(doric::UnixDomainServerTransport*))()>)
+001a6dcc W std::function<void (int)>::function<std::_Bind<void (doric::SocketIOHandler::*(doric::SocketIOHandler*))()>, void, void>(std::_Bind<void (doric::SocketIOHandler::*(doric::SocketIOHandler*))()>)
+001a5bc0 W std::function<void (int)>::function<std::_Bind<void (doric::TcpClientTransport::*(doric::TcpClientTransport*))()>, void, void>(std::_Bind<void (doric::TcpClientTransport::*(doric::TcpClientTransport*))()>)
+001a5e30 W std::function<void (int)>::function<std::_Bind<void (doric::TcpServerTransport::*(doric::TcpServerTransport*))()>, void, void>(std::_Bind<void (doric::TcpServerTransport::*(doric::TcpServerTransport*))()>)
+001a9010 W std::function<void (int)>::function<std::_Bind<void (doric::SecureSocketIOHandler::*(doric::SecureSocketIOHandler*))()>, void, void>(std::_Bind<void (doric::SecureSocketIOHandler::*(doric::SecureSocketIOHandler*))()>)
+001a5fc4 W std::function<void (int)>::function<std::_Bind<void (doric::UnixDomainClientTransport::*(doric::UnixDomainClientTransport*))()>, void, void>(std::_Bind<void (doric::UnixDomainClientTransport::*(doric::UnixDomainClientTransport*))()>)
+001a607c W std::function<void (int)>::function<std::_Bind<void (doric::UnixDomainServerTransport::*(doric::UnixDomainServerTransport*))()>, void, void>(std::_Bind<void (doric::UnixDomainServerTransport::*(doric::UnixDomainServerTransport*))()>)
+0018dcb4 W std::function<void ()>::function<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, int, int))(int, int)>, void, void>(std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, int, int))(int, int)>)
+0018db60 W std::function<void ()>::function<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*))()>, void, void>(std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*))()>)
+0018dcb4 W std::function<void ()>::function<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, int, int))(int, int)>, void, void>(std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, int, int))(int, int)>)
+0018db60 W std::function<void ()>::function<std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*))()>, void, void>(std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*))()>)
+002add88 V typeinfo for doric::internal::HalleyObserverStub* (std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+002adb80 V typeinfo for doric::internal::SoftwareUpdateObserverStub* (std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+002ad5e0 V typeinfo for SoftwareUpdateManager::SoftwareUpdaterDoricEmitter
+002add90 V typeinfo for Doric::HalleyObserver
+002ad5d8 V typeinfo for Doric::SoftwareUpdater
+002ad430 V typeinfo for Doric::HalleyController
+002adb88 V typeinfo for Doric::SoftwareUpdateObserver
+002adae4 D typeinfo for doric::SocketIOHandler
+002ad998 D typeinfo for doric::SocketTransport
+002ad7a4 V typeinfo for doric::TransportListener
+002ad9a4 D typeinfo for doric::TcpClientTransport
+002ad9b0 D typeinfo for doric::TcpServerTransport
+002adb58 D typeinfo for doric::SecureSocketIOHandler
+002ad9bc D typeinfo for doric::UnixDomainClientTransport
+002ad9c8 D typeinfo for doric::UnixDomainServerTransport
+002ad7b8 D typeinfo for doric::Bus
+002adb90 V typeinfo for doric::internal::DoricSkeleton
+002ad798 V typeinfo for doric::internal::IncompleteData
+002adfa0 V typeinfo for doric::internal::DoricSkeletonBase<Doric::HalleyObserver>
+002adb98 V typeinfo for doric::internal::DoricSkeletonBase<Doric::SoftwareUpdater>
+002add98 V typeinfo for doric::internal::DoricSkeletonBase<Doric::HalleyController>
+002adca0 V typeinfo for doric::internal::DoricSkeletonBase<Doric::SoftwareUpdateObserver>
+002ae018 D typeinfo for doric::internal::HalleyObserverStub
+002adc24 D typeinfo for doric::internal::SoftwareUpdaterStub
+002ade98 D typeinfo for doric::internal::HalleyControllerStub
+002ae00c D typeinfo for doric::internal::HalleyObserverSkeleton
+002adc18 D typeinfo for doric::internal::SoftwareUpdaterSkeleton
+002ade8c D typeinfo for doric::internal::HalleyControllerSkeleton
+002add08 D typeinfo for doric::internal::SoftwareUpdateObserverStub
+002adcfc D typeinfo for doric::internal::SoftwareUpdateObserverSkeleton
+002ad808 V typeinfo for doric::internal::DoricStub
+002adb08 D typeinfo for doric::Transport
+002adda4 V typeinfo for doric::internal::HalleyObserverStub* (*)(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+002adba4 V typeinfo for doric::internal::SoftwareUpdateObserverStub* (*)(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+002ad810 V typeinfo for std::_Sp_counted_ptr<doric::internal::Session*, (__gnu_cxx::_Lock_policy)1>
+002ad81c V typeinfo for std::_Sp_counted_ptr<doric::internal::DoricStub*, (__gnu_cxx::_Lock_policy)1>
+002ad3d0 V typeinfo for std::_Weak_result_type<void (HalleyDoricServer::*)(camera_malfunction, bool)>
+002ad418 V typeinfo for std::_Weak_result_type<void (HalleyDoricServer::*)(Doric::SourcePhysicalAddress const&)>
+002ad400 V typeinfo for std::_Weak_result_type<void (HalleyDoricServer::*)(std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> > const&)>
+002ad40c V typeinfo for std::_Weak_result_type<void (HalleyDoricServer::*)(std::vector<bool, std::allocator<bool> > const&)>
+002ad3dc V typeinfo for std::_Weak_result_type<void (HalleyDoricServer::*)(bool, int, bool, int, bool, int, bool, int)>
+002ad3c4 V typeinfo for std::_Weak_result_type<void (HalleyDoricServer::*)(unsigned char)>
+002ad424 V typeinfo for std::_Weak_result_type<void (HalleyDoricServer::*)(int)>
+002ad3f4 V typeinfo for std::_Weak_result_type<void (HalleyDoricServer::*)(int, int)>
+002ad3e8 V typeinfo for std::_Weak_result_type<void (HalleyDoricServer::*)()>
+002adacc V typeinfo for std::_Weak_result_type<void (doric::SocketIOHandler::*)()>
+002ad8ec V typeinfo for std::_Weak_result_type<void (doric::SocketTransport::*)(char const*)>
+002ad8e0 V typeinfo for std::_Weak_result_type<void (doric::SocketTransport::*)(void const*, unsigned int)>
+002ad8f8 V typeinfo for std::_Weak_result_type<void (doric::SocketTransport::*)()>
+002ad8a8 V typeinfo for std::_Weak_result_type<void (doric::TcpClientTransport::*)()>
+002ad8b4 V typeinfo for std::_Weak_result_type<void (doric::TcpServerTransport::*)()>
+002adb40 V typeinfo for std::_Weak_result_type<void (doric::SecureSocketIOHandler::*)()>
+002ad8c0 V typeinfo for std::_Weak_result_type<void (doric::UnixDomainClientTransport::*)()>
+002ad8cc V typeinfo for std::_Weak_result_type<void (doric::UnixDomainServerTransport::*)()>
+002ad78c V typeinfo for std::_Weak_result_type<void (doric::Bus::*)(doric::internal::Packet const&)>
+002ad5f8 V typeinfo for std::_Sp_counted_ptr_inplace<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter, std::allocator<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter>, (__gnu_cxx::_Lock_policy)1>
+002ad958 V typeinfo for std::_Sp_counted_ptr_inplace<doric::RegisteredDescriptor, std::allocator<doric::RegisteredDescriptor>, (__gnu_cxx::_Lock_policy)1>
+002ad384 V typeinfo for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(camera_malfunction, bool), true>
+002ad3b4 V typeinfo for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(Doric::SourcePhysicalAddress const&), true>
+002ad3a4 V typeinfo for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> > const&), true>
+002ad3ac V typeinfo for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(std::vector<bool, std::allocator<bool> > const&), true>
+002ad38c V typeinfo for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(bool, int, bool, int, bool, int, bool, int), true>
+002ad37c V typeinfo for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(unsigned char), true>
+002ad3bc V typeinfo for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(int), true>
+002ad39c V typeinfo for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(int, int), true>
+002ad394 V typeinfo for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(), true>
+002adac4 V typeinfo for std::_Weak_result_type_memfun<void (doric::SocketIOHandler::*)(), true>
+002ad8a0 V typeinfo for std::_Weak_result_type_memfun<void (doric::SocketTransport::*)(char const*), true>
+002ad890 V typeinfo for std::_Weak_result_type_memfun<void (doric::SocketTransport::*)(void const*, unsigned int), true>
+002ad898 V typeinfo for std::_Weak_result_type_memfun<void (doric::SocketTransport::*)(), true>
+002ad870 V typeinfo for std::_Weak_result_type_memfun<void (doric::TcpClientTransport::*)(), true>
+002ad878 V typeinfo for std::_Weak_result_type_memfun<void (doric::TcpServerTransport::*)(), true>
+002adb38 V typeinfo for std::_Weak_result_type_memfun<void (doric::SecureSocketIOHandler::*)(), true>
+002ad880 V typeinfo for std::_Weak_result_type_memfun<void (doric::UnixDomainClientTransport::*)(), true>
+002ad888 V typeinfo for std::_Weak_result_type_memfun<void (doric::UnixDomainServerTransport::*)(), true>
+002ad784 V typeinfo for std::_Weak_result_type_memfun<void (doric::Bus::*)(doric::internal::Packet const&), true>
+002ad498 V typeinfo for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, camera_malfunction, bool))(camera_malfunction, bool)>
+002ad474 V typeinfo for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, Doric::SourcePhysicalAddress))(Doric::SourcePhysicalAddress const&)>
+002ad45c V typeinfo for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> >))(std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> > const&)>
+002ad468 V typeinfo for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, std::vector<bool, std::allocator<bool> >))(std::vector<bool, std::allocator<bool> > const&)>
+002ad4a4 V typeinfo for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, bool, int, bool, int, bool, int, bool, int))(bool, int, bool, int, bool, int, bool, int)>
+002ad48c V typeinfo for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, unsigned char))(unsigned char)>
+002ad480 V typeinfo for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, int))(int)>
+002ad450 V typeinfo for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, int, int))(int, int)>
+002ad444 V typeinfo for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*))()>
+002adad8 V typeinfo for std::_Bind<void (doric::SocketIOHandler::*(doric::SocketIOHandler*))()>
+002ad910 V typeinfo for std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*, std::_Placeholder<1>))(char const*)>
+002ad904 V typeinfo for std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*, std::_Placeholder<1>, std::_Placeholder<2>))(void const*, unsigned int)>
+002ad91c V typeinfo for std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*))()>
+002ad928 V typeinfo for std::_Bind<void (doric::TcpClientTransport::*(doric::TcpClientTransport*))()>
+002ad934 V typeinfo for std::_Bind<void (doric::TcpServerTransport::*(doric::TcpServerTransport*))()>
+002adb4c V typeinfo for std::_Bind<void (doric::SecureSocketIOHandler::*(doric::SecureSocketIOHandler*))()>
+002ad940 V typeinfo for std::_Bind<void (doric::UnixDomainClientTransport::*(doric::UnixDomainClientTransport*))()>
+002ad94c V typeinfo for std::_Bind<void (doric::UnixDomainServerTransport::*(doric::UnixDomainServerTransport*))()>
+002ad7ac V typeinfo for std::_Bind<void (doric::Bus::*(doric::Bus*, std::_Placeholder<1>))(doric::internal::Packet const&)>
+002ad990 d typeinfo for doric::SocketTransport::setTimer(unsigned int)::{lambda(int)#1}
+002791c0 V typeinfo name for doric::internal::HalleyObserverStub* (std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+00278f54 V typeinfo name for doric::internal::SoftwareUpdateObserverStub* (std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+00276e64 V typeinfo name for SoftwareUpdateManager::SoftwareUpdaterDoricEmitter
+00279208 V typeinfo name for Doric::HalleyObserver
+00276e48 V typeinfo name for Doric::SoftwareUpdater
+00275d64 V typeinfo name for Doric::HalleyController
+00278fa4 V typeinfo name for Doric::SoftwareUpdateObserver
+00278a24 R typeinfo name for doric::SocketIOHandler
+0027852c R typeinfo name for doric::SocketTransport
+00277858 V typeinfo name for doric::TransportListener
+00278548 R typeinfo name for doric::TcpClientTransport
+00278568 R typeinfo name for doric::TcpServerTransport
+00278cd4 R typeinfo name for doric::SecureSocketIOHandler
+00278588 R typeinfo name for doric::UnixDomainClientTransport
+002785ac R typeinfo name for doric::UnixDomainServerTransport
+002779e4 R typeinfo name for doric::Bus
+00278fc8 V typeinfo name for doric::internal::DoricSkeleton
+00277834 V typeinfo name for doric::internal::IncompleteData
+00279328 V typeinfo name for doric::internal::DoricSkeletonBase<Doric::HalleyObserver>
+00278fec V typeinfo name for doric::internal::DoricSkeletonBase<Doric::SoftwareUpdater>
+00279224 V typeinfo name for doric::internal::DoricSkeletonBase<Doric::HalleyController>
+002790f4 V typeinfo name for doric::internal::DoricSkeletonBase<Doric::SoftwareUpdateObserver>
+002793b4 R typeinfo name for doric::internal::HalleyObserverStub
+002790cc R typeinfo name for doric::internal::SoftwareUpdaterStub
+00279300 R typeinfo name for doric::internal::HalleyControllerStub
+00279388 R typeinfo name for doric::internal::HalleyObserverSkeleton
+002790a0 R typeinfo name for doric::internal::SoftwareUpdaterSkeleton
+002792d4 R typeinfo name for doric::internal::HalleyControllerSkeleton
+00279190 R typeinfo name for doric::internal::SoftwareUpdateObserverStub
+0027915c R typeinfo name for doric::internal::SoftwareUpdateObserverSkeleton
+00277c0c V typeinfo name for doric::internal::DoricStub
+00278a98 R typeinfo name for doric::Transport
+00279268 V typeinfo name for doric::internal::HalleyObserverStub* (*)(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+0027902c V typeinfo name for doric::internal::SoftwareUpdateObserverStub* (*)(std::shared_ptr<doric::internal::Session>, unsigned int, unsigned int)
+00277c28 V typeinfo name for std::_Sp_counted_ptr<doric::internal::Session*, (__gnu_cxx::_Lock_policy)1>
+00277c78 V typeinfo name for std::_Sp_counted_ptr<doric::internal::DoricStub*, (__gnu_cxx::_Lock_policy)1>
+00275b64 V typeinfo name for std::_Weak_result_type<void (HalleyDoricServer::*)(camera_malfunction, bool)>
+00275ce4 V typeinfo name for std::_Weak_result_type<void (HalleyDoricServer::*)(Doric::SourcePhysicalAddress const&)>
+00275c44 V typeinfo name for std::_Weak_result_type<void (HalleyDoricServer::*)(std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> > const&)>
+00275ca0 V typeinfo name for std::_Weak_result_type<void (HalleyDoricServer::*)(std::vector<bool, std::allocator<bool> > const&)>
+00275ba8 V typeinfo name for std::_Weak_result_type<void (HalleyDoricServer::*)(bool, int, bool, int, bool, int, bool, int)>
+00275b34 V typeinfo name for std::_Weak_result_type<void (HalleyDoricServer::*)(unsigned char)>
+00275d34 V typeinfo name for std::_Weak_result_type<void (HalleyDoricServer::*)(int)>
+00275c10 V typeinfo name for std::_Weak_result_type<void (HalleyDoricServer::*)(int, int)>
+00275be0 V typeinfo name for std::_Weak_result_type<void (HalleyDoricServer::*)()>
+00278984 V typeinfo name for std::_Weak_result_type<void (doric::SocketIOHandler::*)()>
+00277ff0 V typeinfo name for std::_Weak_result_type<void (doric::SocketTransport::*)(char const*)>
+00277fb4 V typeinfo name for std::_Weak_result_type<void (doric::SocketTransport::*)(void const*, unsigned int)>
+00278028 V typeinfo name for std::_Weak_result_type<void (doric::SocketTransport::*)()>
+00277eb4 V typeinfo name for std::_Weak_result_type<void (doric::TcpClientTransport::*)()>
+00277ef0 V typeinfo name for std::_Weak_result_type<void (doric::TcpServerTransport::*)()>
+00278b1c V typeinfo name for std::_Weak_result_type<void (doric::SecureSocketIOHandler::*)()>
+00277f2c V typeinfo name for std::_Weak_result_type<void (doric::UnixDomainClientTransport::*)()>
+00277f6c V typeinfo name for std::_Weak_result_type<void (doric::UnixDomainServerTransport::*)()>
+002777f4 V typeinfo name for std::_Weak_result_type<void (doric::Bus::*)(doric::internal::Packet const&)>
+00276f04 V typeinfo name for std::_Sp_counted_ptr_inplace<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter, std::allocator<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter>, (__gnu_cxx::_Lock_policy)1>
+0027820c V typeinfo name for std::_Sp_counted_ptr_inplace<doric::RegisteredDescriptor, std::allocator<doric::RegisteredDescriptor>, (__gnu_cxx::_Lock_policy)1>
+002758d8 V typeinfo name for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(camera_malfunction, bool), true>
+00275a9c V typeinfo name for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(Doric::SourcePhysicalAddress const&), true>
+002759e4 V typeinfo name for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> > const&), true>
+00275a4c V typeinfo name for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(std::vector<bool, std::allocator<bool> > const&), true>
+00275928 V typeinfo name for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(bool, int, bool, int, bool, int, bool, int), true>
+0027589c V typeinfo name for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(unsigned char), true>
+00275af8 V typeinfo name for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(int), true>
+002759a8 V typeinfo name for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(int, int), true>
+0027596c V typeinfo name for std::_Weak_result_type_memfun<void (HalleyDoricServer::*)(), true>
+00278940 V typeinfo name for std::_Weak_result_type_memfun<void (doric::SocketIOHandler::*)(), true>
+00277e70 V typeinfo name for std::_Weak_result_type_memfun<void (doric::SocketTransport::*)(char const*), true>
+00277de8 V typeinfo name for std::_Weak_result_type_memfun<void (doric::SocketTransport::*)(void const*, unsigned int), true>
+00277e2c V typeinfo name for std::_Weak_result_type_memfun<void (doric::SocketTransport::*)(), true>
+00277cc8 V typeinfo name for std::_Weak_result_type_memfun<void (doric::TcpClientTransport::*)(), true>
+00277d0c V typeinfo name for std::_Weak_result_type_memfun<void (doric::TcpServerTransport::*)(), true>
+00278ad4 V typeinfo name for std::_Weak_result_type_memfun<void (doric::SecureSocketIOHandler::*)(), true>
+00277d50 V typeinfo name for std::_Weak_result_type_memfun<void (doric::UnixDomainClientTransport::*)(), true>
+00277d9c V typeinfo name for std::_Weak_result_type_memfun<void (doric::UnixDomainServerTransport::*)(), true>
+002777a8 V typeinfo name for std::_Weak_result_type_memfun<void (doric::Bus::*)(doric::internal::Packet const&), true>
+00275f2c V typeinfo name for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, camera_malfunction, bool))(camera_malfunction, bool)>
+00275e88 V typeinfo name for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, Doric::SourcePhysicalAddress))(Doric::SourcePhysicalAddress const&)>
+00275df0 V typeinfo name for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> >))(std::vector<Doric::FaceDetection, std::allocator<Doric::FaceDetection> > const&)>
+00275e48 V typeinfo name for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, std::vector<bool, std::allocator<bool> >))(std::vector<bool, std::allocator<bool> > const&)>
+00275f70 V typeinfo name for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, bool, int, bool, int, bool, int, bool, int))(bool, int, bool, int, bool, int, bool, int)>
+00275f00 V typeinfo name for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, unsigned char))(unsigned char)>
+00275ed4 V typeinfo name for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, int))(int)>
+00275dc4 V typeinfo name for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*, int, int))(int, int)>
+00275d98 V typeinfo name for std::_Bind<void (HalleyDoricServer::*(HalleyDoricServer*))()>
+002789bc V typeinfo name for std::_Bind<void (doric::SocketIOHandler::*(doric::SocketIOHandler*))()>
+002780b4 V typeinfo name for std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*, std::_Placeholder<1>))(char const*)>
+00278060 V typeinfo name for std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*, std::_Placeholder<1>, std::_Placeholder<2>))(void const*, unsigned int)>
+002780fc V typeinfo name for std::_Bind<void (doric::SocketTransport::*(doric::SocketTransport*))()>
+0027812c V typeinfo name for std::_Bind<void (doric::TcpClientTransport::*(doric::TcpClientTransport*))()>
+00278160 V typeinfo name for std::_Bind<void (doric::TcpServerTransport::*(doric::TcpServerTransport*))()>
+00278b58 V typeinfo name for std::_Bind<void (doric::SecureSocketIOHandler::*(doric::SecureSocketIOHandler*))()>
+00278194 V typeinfo name for std::_Bind<void (doric::UnixDomainClientTransport::*(doric::UnixDomainClientTransport*))()>
+002781d0 V typeinfo name for std::_Bind<void (doric::UnixDomainServerTransport::*(doric::UnixDomainServerTransport*))()>
+00277874 V typeinfo name for std::_Bind<void (doric::Bus::*(doric::Bus*, std::_Placeholder<1>))(doric::internal::Packet const&)>
+002785d0 r typeinfo name for doric::SocketTransport::setTimer(unsigned int)::{lambda(int)#1}
+002ad664 V vtable for SoftwareUpdateManager::SoftwareUpdaterDoricEmitter
+002adfac V vtable for Doric::HalleyObserver
+002adbb4 V vtable for Doric::SoftwareUpdater
+002addb4 V vtable for Doric::HalleyController
+002adcac V vtable for Doric::SoftwareUpdateObserver
+002adaec D vtable for doric::SocketIOHandler
+002ad9d4 D vtable for doric::SocketTransport
+002ada04 D vtable for doric::TcpClientTransport
+002ada34 D vtable for doric::TcpServerTransport
+002adb64 D vtable for doric::SecureSocketIOHandler
+002ada64 D vtable for doric::UnixDomainClientTransport
+002ada94 D vtable for doric::UnixDomainServerTransport
+002ad7d0 D vtable for doric::Bus
+002adbe8 V vtable for doric::internal::DoricSkeleton
+002ad7f4 V vtable for doric::internal::IncompleteData
+002adff4 V vtable for doric::internal::DoricSkeletonBase<Doric::HalleyObserver>
+002adc00 V vtable for doric::internal::DoricSkeletonBase<Doric::SoftwareUpdater>
+002ade74 V vtable for doric::internal::DoricSkeletonBase<Doric::HalleyController>
+002adce4 V vtable for doric::internal::DoricSkeletonBase<Doric::SoftwareUpdateObserver>
+002ae050 D vtable for doric::internal::HalleyObserverStub
+002adc5c D vtable for doric::internal::SoftwareUpdaterStub
+002aded0 D vtable for doric::internal::HalleyControllerStub
+002ae038 D vtable for doric::internal::HalleyObserverSkeleton
+002adc44 D vtable for doric::internal::SoftwareUpdaterSkeleton
+002adeb8 D vtable for doric::internal::HalleyControllerSkeleton
+002add40 D vtable for doric::internal::SoftwareUpdateObserverStub
+002add28 D vtable for doric::internal::SoftwareUpdateObserverSkeleton
+002ad828 V vtable for doric::internal::DoricStub
+002adb10 D vtable for doric::Transport
+002ad838 V vtable for std::_Sp_counted_ptr<doric::internal::Session*, (__gnu_cxx::_Lock_policy)1>
+002ad854 V vtable for std::_Sp_counted_ptr<doric::internal::DoricStub*, (__gnu_cxx::_Lock_policy)1>
+002ad6b4 V vtable for std::_Sp_counted_ptr_inplace<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter, std::allocator<SoftwareUpdateManager::SoftwareUpdaterDoricEmitter>, (__gnu_cxx::_Lock_policy)1>
+002ad974 V vtable for std::_Sp_counted_ptr_inplace<doric::RegisteredDescriptor, std::allocator<doric::RegisteredDescriptor>, (__gnu_cxx::_Lock_policy)1>
+001b255c W non-virtual thunk to doric::internal::HalleyObserverStub::~HalleyObserverStub()
+001b22c8 W non-virtual thunk to doric::internal::HalleyObserverStub::~HalleyObserverStub()
+001aa8b0 W non-virtual thunk to doric::internal::SoftwareUpdaterStub::~SoftwareUpdaterStub()
+001aab5c W non-virtual thunk to doric::internal::SoftwareUpdaterStub::~SoftwareUpdaterStub()
+001b0578 W non-virtual thunk to doric::internal::HalleyControllerStub::~HalleyControllerStub()
+001b02e4 W non-virtual thunk to doric::internal::HalleyControllerStub::~HalleyControllerStub()
+001ac6d4 W non-virtual thunk to doric::internal::SoftwareUpdateObserverStub::~SoftwareUpdateObserverStub()
+001ac980 W non-virtual thunk to doric::internal::SoftwareUpdateObserverStub::~SoftwareUpdateObserverStub()
+002789ec r doric::SocketIOHandler::request_output()::__PRETTY_FUNCTION__
+00278280 r doric::TcpClientTransport::connectImpl()::__PRETTY_FUNCTION__
+00278274 r doric::TcpClientTransport::connectImpl()::__func__
+002782c4 r doric::TcpServerTransport::connectImpl()::__PRETTY_FUNCTION__
+002782b8 r doric::TcpServerTransport::connectImpl()::__func__
+0027843c r doric::TcpServerTransport::client_ready()::__PRETTY_FUNCTION__
+002793fc r doric::RegisteredDescriptor::RegisteredDescriptor(int, socklib::Listener&, std::function<void (int)>)::__PRETTY_FUNCTION__
+00278c98 r doric::SecureSocketIOHandler::request_output()::__PRETTY_FUNCTION__
+00278b90 r doric::SecureSocketIOHandler::ssl_process_do_read()::__PRETTY_FUNCTION__
+00278bcc r doric::SecureSocketIOHandler::ssl_process_do_read()::__func__
+00278be0 r doric::SecureSocketIOHandler::ssl_process_do_write()::__PRETTY_FUNCTION__
+00278c1c r doric::SecureSocketIOHandler::ssl_process_do_write()::__func__
+00278c34 r doric::SecureSocketIOHandler::connect(std::shared_ptr<doric::RegisteredDescriptor>)::__PRETTY_FUNCTION__
+002783c4 r doric::UnixDomainClientTransport::connectImpl()::__PRETTY_FUNCTION__
+002783b8 r doric::UnixDomainClientTransport::connectImpl()::__func__
+0027846c r doric::UnixDomainClientTransport::UnixDomainClientTransport(socklib::Listener&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)::__PRETTY_FUNCTION__
+00278378 r doric::UnixDomainServerTransport::connectImpl()::__PRETTY_FUNCTION__
+0027836c r doric::UnixDomainServerTransport::connectImpl()::__func__
+00278404 r doric::UnixDomainServerTransport::client_ready()::__PRETTY_FUNCTION__
+002784cc r doric::UnixDomainServerTransport::UnixDomainServerTransport(socklib::Listener&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)::__PRETTY_FUNCTION__
+002778c4 r doric::Bus::sendPacket(doric::internal::Packet const&)::__PRETTY_FUNCTION__
+00277984 r doric::Bus::addReceiveType(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)::__PRETTY_FUNCTION__
+00277930 r doric::Bus::addLocalService(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, doric::internal::DoricSkeleton*)::__PRETTY_FUNCTION__
+002779b4 r doric::Bus::addTransmitType(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)::__PRETTY_FUNCTION__
+00277900 r doric::Bus::removeLocalServices()::__PRETTY_FUNCTION__
+00179850 t endPairing
+002ccec8 B facedetect_doric_subscriber
+002c790c B ir_doric_subscriber
+0017bdd0 T isPairingModuleInitiated
+002ccf00 B motiondetect_doric_invalid_gain
+002ccf04 B motiondetect_doric_report
+0017be24 T pairingInstanceInit
+002cb290 b pairingModuleInitiated
+001844d0 T peripheralSpecificEndPairing
+001843a0 T peripheralSpecificUpdatePairingStatus
+00179f1c T peripheral_pairing_is_paired
+0017a518 T peripheral_pairing_server_cleanup
+00179f78 T peripheral_pairing_server_init
+0017a584 T peripheral_pairing_server_one_poll
+0017af50 T peripheral_pairing_server_start
+0017b048 T peripheral_pairing_set_disconnect_func
+0017aff4 T peripheral_pairing_set_status_func
+002c6c8c B source_physical_address_doric_subscriber
+002c6ce4 B video_format_doric_subscriber

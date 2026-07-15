@@ -1,0 +1,216 @@
+
+/mnt/data/doric_work/extracted_apps/main.bin:	file format elf32-littlearm
+
+Disassembly of section .text:
+
+001857a0 <eventloop>:
+  185800: e59f1310     	ldr	r1, [pc, #0x310]        @ 0x185b18 <eventloop+0x378>
+  185804: e28d509c     	add	r5, sp, #156
+  185808: e08f1001     	add	r1, pc, r1
+  18580c: e1a0b000     	mov	r11, r0
+  185810: e28d90a4     	add	r9, sp, #164
+  185814: e2812004     	add	r2, r1, #4
+  185818: e1a00005     	mov	r0, r5
+  18581c: e3a03000     	mov	r3, #0
+  185820: e58d909c     	str	r9, [sp, #0x9c]
+  185824: ebfd570d     	bl	0xdb460 <void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>::_M_construct<char const*>(char const*, char const*, std::forward_iterator_tag)> @ imm = #-0xaa3cc
+  185828: e3a03000     	mov	r3, #0
+  18582c: e3a00084     	mov	r0, #132
+  185830: e58d3084     	str	r3, [sp, #0x84]
+  185834: ebfc1d4c     	bl	0x8cd6c <.plt+0x8c>     @ imm = #-0xf8ad0
+  185838: e59f32dc     	ldr	r3, [pc, #0x2dc]        @ 0x185b1c <eventloop+0x37c>
+  18583c: e59f22dc     	ldr	r2, [pc, #0x2dc]        @ 0x185b20 <eventloop+0x380>
+  185840: e7961003     	ldr	r1, [r6, r3]
+  185844: e59f32d8     	ldr	r3, [pc, #0x2d8]        @ 0x185b24 <eventloop+0x384>
+  185848: e58d1018     	str	r1, [sp, #0x18]
+  18584c: e7961002     	ldr	r1, [r6, r2]
+  185850: e08f3003     	add	r3, pc, r3
+  185854: e3a02000     	mov	r2, #0
+  185858: e28d607c     	add	r6, sp, #124
+  18585c: e58d1014     	str	r1, [sp, #0x14]
+  185860: e58d300c     	str	r3, [sp, #0xc]
+  185864: e58d2008     	str	r2, [sp, #0x8]
+  185868: e58d5004     	str	r5, [sp, #0x4]
+  18586c: e58db000     	str	r11, [sp]
+  185870: e58d6010     	str	r6, [sp, #0x10]
+  185874: e1a03004     	mov	r3, r4
+  185878: e3a02001     	mov	r2, #1
+  18587c: e3a01002     	mov	r1, #2
+  185880: e1a07000     	mov	r7, r0
+  185884: eb00be2a     	bl	0x1b5134 <NodNode::NodNode(NodNode::NodDevType, NodNode::NodMode, socklib::Listener&, char const*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> const&, in6_addr const*, bool (*)(char const*), std::function<void (std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>> const&, int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>&)>, int (*)(int, void const*, unsigned int, int, sockaddr const*, unsigned int), int (*)(int, void*, unsigned int, int, sockaddr*, unsigned int*))> @ imm = #0x2f8a8
+  185888: e59d3084     	ldr	r3, [sp, #0x84]
+  18588c: e3530000     	cmp	r3, #0
+  185890: 0a000003     	beq	0x1858a4 <eventloop+0x104> @ imm = #0xc
+  185894: e3a02003     	mov	r2, #3
+  185898: e1a01006     	mov	r1, r6
+  18589c: e1a00006     	mov	r0, r6
+  1858a0: e12fff33     	blx	r3
+  1858a4: e59d009c     	ldr	r0, [sp, #0x9c]
+  1858a8: e1500009     	cmp	r0, r9
+  1858ac: 0a000000     	beq	0x1858b4 <eventloop+0x114> @ imm = #0x0
+  1858b0: ebfc1fe2     	bl	0x8d840 <.plt+0xb60>    @ imm = #-0xf8078
+  1858b4: e59f126c     	ldr	r1, [pc, #0x26c]        @ 0x185b28 <eventloop+0x388>
+  1858b8: e28d906c     	add	r9, sp, #108
+  1858bc: e08f1001     	add	r1, pc, r1
+  1858c0: e2812004     	add	r2, r1, #4
+  1858c4: e3a03000     	mov	r3, #0
+  1858c8: e28d0064     	add	r0, sp, #100
+  1858cc: e58d9064     	str	r9, [sp, #0x64]
+  1858d0: ebfd56e2     	bl	0xdb460 <void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>::_M_construct<char const*>(char const*, char const*, std::forward_iterator_tag)> @ imm = #-0xaa478
+  1858d4: e3a0100a     	mov	r1, #10
+  1858d8: e1a00005     	mov	r0, r5
+  1858dc: eb011b93     	bl	0x1cc730 <netaddr_initAsAddrAny> @ imm = #0x46e4c
+  1858e0: e59f1244     	ldr	r1, [pc, #0x244]        @ 0x185b2c <eventloop+0x38c>
+  1858e4: e1a00005     	mov	r0, r5
+  1858e8: eb011d23     	bl	0x1ccd7c <netaddr_setIPPort> @ imm = #0x4748c
+  1858ec: e59d1068     	ldr	r1, [sp, #0x68]
+  1858f0: e3510000     	cmp	r1, #0
+  1858f4: 1a00003f     	bne	0x1859f8 <eventloop+0x258> @ imm = #0xfc
+  1858f8: e1a00005     	mov	r0, r5
+  1858fc: eb011a3a     	bl	0x1cc1ec <netaddr_setScopeId> @ imm = #0x468e8
+  185900: e1a00006     	mov	r0, r6
+  185904: eb01223d     	bl	0x1ce200 <netaddr::netaddr::netaddr()> @ imm = #0x488f4
+  185908: e1a01005     	mov	r1, r5
+  18590c: e1a00006     	mov	r0, r6
+  185910: eb012310     	bl	0x1ce558 <netaddr::netaddr::operator=(net_addr const&)> @ imm = #0x48c40
+  185914: e3a00060     	mov	r0, #96
+  185918: ebfc1d13     	bl	0x8cd6c <.plt+0x8c>     @ imm = #-0xf8bb4
+  18591c: e1a0300a     	mov	r3, r10
+  185920: e1a02006     	mov	r2, r6
+  185924: e1a01004     	mov	r1, r4
+  185928: e1a05000     	mov	r5, r0
+  18592c: eb006f6c     	bl	0x1a16e4 <doric::TcpServerTransport::TcpServerTransport(socklib::Listener&, netaddr::netaddr const&, ssl_ctx_st*)> @ imm = #0x1bdb0
+  185930: e59d0064     	ldr	r0, [sp, #0x64]
+  185934: e1500009     	cmp	r0, r9
+  185938: 0a000000     	beq	0x185940 <eventloop+0x1a0> @ imm = #0x0
+  18593c: ebfc1fbf     	bl	0x8d840 <.plt+0xb60>    @ imm = #-0xf8104
+  185940: e3a00e15     	mov	r0, #336
+  185944: ebfc1d08     	bl	0x8cd6c <.plt+0x8c>     @ imm = #-0xf8be0
+  185948: e1a02005     	mov	r2, r5
+  18594c: e1a01004     	mov	r1, r4
+  185950: e1a06000     	mov	r6, r0
+  185954: eb0011b9     	bl	0x18a040 <HalleyDoricServer::HalleyDoricServer(socklib::Listener&, doric::Transport&)> @ imm = #0x46e4
+  185958: e1a00006     	mov	r0, r6
+  18595c: eb000499     	bl	0x186bc8 <HalleyDoricServer::listen()> @ imm = #0x1264
+  185960: e59f91c8     	ldr	r9, [pc, #0x1c8]        @ 0x185b30 <eventloop+0x390>
+  185964: e59fa1c8     	ldr	r10, [pc, #0x1c8]       @ 0x185b34 <eventloop+0x394>
+  185968: e08f9009     	add	r9, pc, r9
+  18596c: e08fa00a     	add	r10, pc, r10
+  185970: ea000001     	b	0x18597c <eventloop+0x1dc> @ imm = #0x4
+  185974: e1a00004     	mov	r0, r4
+  185978: eb00c99b     	bl	0x1b7fec <socklib::Listener::poll()> @ imm = #0x3266c
+  18597c: e5dd302f     	ldrb	r3, [sp, #0x2f]
+  185980: e3530000     	cmp	r3, #0
+  185984: 1afffffa     	bne	0x185974 <eventloop+0x1d4> @ imm = #-0x18
+  185988: e59f01a8     	ldr	r0, [pc, #0x1a8]        @ 0x185b38 <eventloop+0x398>
+  18598c: e08f0000     	add	r0, pc, r0
+  185990: ebff4f5c     	bl	0x159708 <hlog_info>    @ imm = #-0x2c290
+  185994: e1a00006     	mov	r0, r6
+  185998: eb0014a3     	bl	0x18ac2c <HalleyDoricServer::~HalleyDoricServer()> @ imm = #0x528c
+  18599c: e3a01e15     	mov	r1, #336
+  1859a0: e1a00006     	mov	r0, r6
+  1859a4: ebfc1eeb     	bl	0x8d558 <.plt+0x878>    @ imm = #-0xf8454
+  1859a8: e5953000     	ldr	r3, [r5]
+  1859ac: e1a00005     	mov	r0, r5
+  1859b0: e5933004     	ldr	r3, [r3, #0x4]
+  1859b4: e12fff33     	blx	r3
+  1859b8: e1a00007     	mov	r0, r7
+  1859bc: eb00bcdc     	bl	0x1b4d34 <NodNode::~NodNode()> @ imm = #0x2f370
+  1859c0: e3a01084     	mov	r1, #132
+  1859c4: e1a00007     	mov	r0, r7
+  1859c8: ebfc1ee2     	bl	0x8d558 <.plt+0x878>    @ imm = #-0xf8478
+  1859cc: e1a00008     	mov	r0, r8
+  1859d0: eb00c588     	bl	0x1b6ff8 <ReactorTerminator::~ReactorTerminator()> @ imm = #0x31620
+  1859d4: e1a00004     	mov	r0, r4
+  1859d8: eb00ca10     	bl	0x1b8220 <socklib::Listener::~Listener()> @ imm = #0x32840
+  1859dc: e59d3024     	ldr	r3, [sp, #0x24]
+  1859e0: e59d20bc     	ldr	r2, [sp, #0xbc]
+  1859e4: e5933000     	ldr	r3, [r3]
+  1859e8: e1520003     	cmp	r2, r3
+  1859ec: 1a000005     	bne	0x185a08 <eventloop+0x268> @ imm = #0x14
+  1859f0: e28dd0c4     	add	sp, sp, #196
+  1859f4: e8bd8ff0     	pop	{r4, r5, r6, r7, r8, r9, r10, r11, pc}
+  1859f8: e59d0064     	ldr	r0, [sp, #0x64]
+  1859fc: ebfc20fd     	bl	0x8ddf8 <.plt+0x1118>   @ imm = #-0xf7c0c
+  185a00: e1a01000     	mov	r1, r0
+  185a04: eaffffbb     	b	0x1858f8 <eventloop+0x158> @ imm = #-0x114
+  185a08: ebfc2025     	bl	0x8daa4 <.plt+0xdc4>    @ imm = #-0xf7f6c
+  185a0c: e3510001     	cmp	r1, #1
+  185a10: 0a00000a     	beq	0x185a40 <eventloop+0x2a0> @ imm = #0x28
+  185a14: e3510002     	cmp	r1, #2
+  185a18: 1a000010     	bne	0x185a60 <eventloop+0x2c0> @ imm = #0x40
+  185a1c: ebfc1dd4     	bl	0x8d174 <.plt+0x494>    @ imm = #-0xf88b0
+  185a20: ebfc21e1     	bl	0x8e1ac <.plt+0x14cc>   @ imm = #-0xf787c
+  185a24: eaffffd7     	b	0x185988 <eventloop+0x1e8> @ imm = #-0xa4
+  185a28: e1a00008     	mov	r0, r8
+  185a2c: eb00c571     	bl	0x1b6ff8 <ReactorTerminator::~ReactorTerminator()> @ imm = #0x315c4
+  185a30: e1a00004     	mov	r0, r4
+  185a34: eb00c9f9     	bl	0x1b8220 <socklib::Listener::~Listener()> @ imm = #0x327e4
+  185a38: ebfc2025     	bl	0x8dad4 <.plt+0xdf4>    @ imm = #-0xf7f6c
+  185a3c: eafffffb     	b	0x185a30 <eventloop+0x290> @ imm = #-0x14
+  185a40: ebfc1dcb     	bl	0x8d174 <.plt+0x494>    @ imm = #-0xf88d4
+  185a44: e1a00009     	mov	r0, r9
+  185a48: ebff4f2e     	bl	0x159708 <hlog_info>    @ imm = #-0x2c348
+  185a4c: e1a0000a     	mov	r0, r10
+  185a50: ebff4f2c     	bl	0x159708 <hlog_info>    @ imm = #-0x2c350
+  185a54: ebfc21d4     	bl	0x8e1ac <.plt+0x14cc>   @ imm = #-0xf78b0
+  185a58: eaffffc7     	b	0x18597c <eventloop+0x1dc> @ imm = #-0xe4
+  185a5c: ebfc21d2     	bl	0x8e1ac <.plt+0x14cc>   @ imm = #-0xf78b8
+  185a60: e1a00006     	mov	r0, r6
+  185a64: eb001470     	bl	0x18ac2c <HalleyDoricServer::~HalleyDoricServer()> @ imm = #0x51c0
+  185a68: e1a00006     	mov	r0, r6
+  185a6c: e3a01e15     	mov	r1, #336
+  185a70: ebfc1eb8     	bl	0x8d558 <.plt+0x878>    @ imm = #-0xf8520
+  185a74: e5953000     	ldr	r3, [r5]
+  185a78: e1a00005     	mov	r0, r5
+  185a7c: e5933004     	ldr	r3, [r3, #0x4]
+  185a80: e12fff33     	blx	r3
+  185a84: e1a00007     	mov	r0, r7
+  185a88: eb00bca9     	bl	0x1b4d34 <NodNode::~NodNode()> @ imm = #0x2f2a4
+  185a8c: e1a00007     	mov	r0, r7
+  185a90: e3a01084     	mov	r1, #132
+  185a94: ebfc1eaf     	bl	0x8d558 <.plt+0x878>    @ imm = #-0xf8544
+  185a98: eaffffe2     	b	0x185a28 <eventloop+0x288> @ imm = #-0x78
+  185a9c: e59d0064     	ldr	r0, [sp, #0x64]
+  185aa0: e1500009     	cmp	r0, r9
+  185aa4: 0afffff6     	beq	0x185a84 <eventloop+0x2e4> @ imm = #-0x28
+  185aa8: ebfc1f64     	bl	0x8d840 <.plt+0xb60>    @ imm = #-0xf8270
+  185aac: eafffff4     	b	0x185a84 <eventloop+0x2e4> @ imm = #-0x30
+  185ab0: eafffff3     	b	0x185a84 <eventloop+0x2e4> @ imm = #-0x34
+  185ab4: e1a00007     	mov	r0, r7
+  185ab8: e3a01084     	mov	r1, #132
+  185abc: ebfc1ea5     	bl	0x8d558 <.plt+0x878>    @ imm = #-0xf856c
+  185ac0: e59d3084     	ldr	r3, [sp, #0x84]
+  185ac4: e3530000     	cmp	r3, #0
+  185ac8: 0a000003     	beq	0x185adc <eventloop+0x33c> @ imm = #0xc
+  185acc: e28d107c     	add	r1, sp, #124
+  185ad0: e1a00001     	mov	r0, r1
+  185ad4: e3a02003     	mov	r2, #3
+  185ad8: e12fff33     	blx	r3
+  185adc: e59d009c     	ldr	r0, [sp, #0x9c]
+  185ae0: e1500009     	cmp	r0, r9
+  185ae4: 0affffcf     	beq	0x185a28 <eventloop+0x288> @ imm = #-0xc4
+  185ae8: ebfc1f54     	bl	0x8d840 <.plt+0xb60>    @ imm = #-0xf82b0
+  185aec: eaffffcd     	b	0x185a28 <eventloop+0x288> @ imm = #-0xcc
+  185af0: eafffff2     	b	0x185ac0 <eventloop+0x320> @ imm = #-0x38
+  185af4: eaffffd9     	b	0x185a60 <eventloop+0x2c0> @ imm = #-0x9c
+  185af8: eaffffda     	b	0x185a68 <eventloop+0x2c8> @ imm = #-0x98
+  185afc: eaffffdc     	b	0x185a74 <eventloop+0x2d4> @ imm = #-0x90
+  185b00: e1a00005     	mov	r0, r5
+  185b04: e3a01060     	mov	r1, #96
+  185b08: ebfc1e92     	bl	0x8d558 <.plt+0x878>    @ imm = #-0xf85b8
+  185b0c: eaffffe2     	b	0x185a9c <eventloop+0x2fc> @ imm = #-0x78
+  185b10: e8 95 12 00  	.word	0x001295e8
+  185b14: dc 09 00 00  	.word	0x000009dc
+  185b18: 40 76 0b 00  	.word	0x000b7640
+  185b1c: 10 09 00 00  	.word	0x00000910
+  185b20: 94 0b 00 00  	.word	0x00000b94
+  185b24: 5c fd ff ff  	.word	0xfffffd5c
+  185b28: 8c 75 0b 00  	.word	0x000b758c
+  185b2c: b8 34 00 00  	.word	0x000034b8
+  185b30: bc fe 0e 00  	.word	0x000efebc
+  185b34: f4 fe 0e 00  	.word	0x000efef4
+  185b38: 78 fe 0e 00  	.word	0x000efe78
+
+00185b3c <(anonymous namespace)::SWandHWisIncompatible::~SWandHWisIncompatible()>:
+  185b3c: e59f106c     	ldr	r1, [pc, #0x6c]         @ 0x185bb0 <(anonymous namespace)::SWandHWisIncompatible::~SWandHWisIncompatible()+0x74>

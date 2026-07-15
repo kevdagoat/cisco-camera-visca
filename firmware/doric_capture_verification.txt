@@ -1,0 +1,43 @@
+Cisco Precision 60 DORIC capture verification
+================================================
+Input: /mnt/data/doric_session.bin
+Input size: 42,602,407 bytes
+Input SHA-256: 6f8d8a7ac14f2705ced8d1f7d0922929d7078e5f4253b0f16e161b9ec54f666b
+Salutation: DORIC\n\x1b (444f5249430a1b)
+Parsed frames: 656
+Frames terminate exactly at EOF: True
+
+Negotiated receive types:
+  [0] SoftwareUpdater: 142176358c1ef069ced27be3c1d796929737dbb56b479a29fcea1be6200bccfb
+  [1] HalleyController: 2b2f251870aabde90fb7bd0427fe762feba01c4f41dbb48aa6c3e2af32592110
+Negotiated transmit types:
+  [0] HalleyObserver: 4d5a6de53873433a3088fb770e5651f0b5a5eca3cf7f0845f8d8061fc0382905
+  [1] SoftwareUpdateObserver: 9bab1c04b4bb64fd14210e47561c87ca88d251ede373fe956452e729e314092c
+
+Method counts: {'subscribe': 1, 'check_upgrade': 1, 'start_upload': 1, 'upload_chunk': 650, 'end_upload': 1, 'start_install': 1}
+
+Upload:
+  ID: 1
+  Target path: /mnt/base/active/peripherals/halley.pkg
+  Declared/reassembled size: 42,595,529 bytes
+  Reassembled SHA-256: 7cd7e72f9bc278f2f8c33c13d146f9e55189665cb2c47450dbde0c479707a68c
+  Chunks: 650 {62665: 1, 65536: 649}
+  end_upload version: HC9.15.0.11 aec227943ed 2021-01-28
+  start_install version: HC9.15.0.11 aec227943ed 2021-01-28
+
+Sample HalleyController frames:
+  get_status: 03 01 01 14
+  get_position: 03 01 01 15
+  get_capabilities: 03 01 01 16
+  ramp_left_speed_5: 04 01 01 17 05
+  ramp_pt_stop: 03 01 01 1f
+  ramp_zoom_in_speed_5: 04 01 01 21 05
+  ramp_zoom_stop: 03 01 01 23
+  focus_near_speed_5: 04 01 01 25 05
+  focus_stop: 03 01 01 27
+  autofocus_trigger: 03 01 01 29
+  power_on: 03 01 01 2b
+  power_off: 03 01 01 2c
+  position_set_example: 0e 01 01 13 87 68 01 c3 74 01 a7 08 01 00 00
+
+Verification result: PASS

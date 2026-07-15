@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>DORIC camera console</title>
+  <style>
+    :root {
+      --ink: #17242b;
+      --panel: #22343d;
+      --panel-deep: #192a31;
+      --screen: #dfe7e8;
+      --muted: #8fa4aa;
+      --line: #405861;
+      --teal: #3bb6a4;
+      --amber: #f2a93b;
+      --danger: #e46f61;
+      --shadow: rgba(4, 14, 18, .34);
+      font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+      color: var(--screen);
+      background: var(--ink);
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background:
+      radial-gradient(circle at 52% -20%, #304954 0, transparent 42rem), var(--ink); }
+    button, input { font: inherit; }
+    button { color: inherit; }
+    button:focus-visible, input:focus-visible {
+      outline: 3px solid var(--amber); outline-offset: 3px;
+    }
+
+    .shell { width: min(1180px, calc(100% - 28px)); margin: 0 auto; padding: 26px 0 42px; }
+    .topbar { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px;
+      border-bottom: 1px solid var(--line); padding-bottom: 16px; }
+    .eyebrow, .label { font: 700 11px/1.2 ui-monospace, SFMono-Regular, Consolas, monospace;
+      text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+    h1 { margin: 5px 0 0; font: 800 clamp(28px, 5vw, 48px)/.92 "Arial Narrow", "Roboto Condensed", sans-serif;
+      letter-spacing: -.04em; text-transform: uppercase; }
+    .connection { display: flex; align-items: center; gap: 10px; font: 700 13px ui-monospace, monospace; }
+    .lamp { width: 11px; height: 11px; border-radius: 50%; background: var(--danger);
+      box-shadow: 0 0 0 5px rgba(228,111,97,.12); }
+    .lamp.online { background: var(--teal); box-shadow: 0 0 0 5px rgba(59,182,164,.13), 0 0 18px var(--teal); }
+
+    .telemetry { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin: 18px 0;
+      background: var(--line); border: 1px solid var(--line); }
+    .readout { min-width: 0; background: var(--panel-deep); padding: 12px 14px; }
+    .readout strong { display: block; margin-top: 6px; overflow: hidden; text-overflow: ellipsis;
+      font: 700 18px/1 ui-monospace, monospace; color: var(--screen); }
+
+    .console { display: grid; grid-template-columns: minmax(340px, 1.16fr) minmax(310px, .84fr); gap: 18px; }
+    .bay { background: linear-gradient(145deg, #273c46, var(--panel)); border: 1px solid #45606b;
+      box-shadow: 0 18px 44px var(--shadow); padding: 20px; border-radius: 8px; }
+    .bay-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+    .bay h2 { margin: 0; font: 800 20px "Arial Narrow", sans-serif; text-transform: uppercase; letter-spacing: .03em; }
+    .key-hint { font: 600 11px ui-monospace, monospace; color: var(--muted); }
+
+    .ptz-grid { display: grid; grid-template-columns: minmax(230px, 1fr) minmax(150px, .62fr); gap: 22px; align-items: center; }
+    .aperture { position: relative; width: min(100%, 360px); aspect-ratio: 1; margin: auto; border-radius: 50%;
+      background: repeating-conic-gradient(from 12deg, #314b55 0 34deg, #263e48 35deg 58deg);
+      border: 2px solid #5f7881; box-shadow: inset 0 0 0 12px #1b2b32, inset 0 0 45px #071115, 0 18px 35px var(--shadow); }
+    .aperture::before, .aperture::after { content: ""; position: absolute; left: 50%; top: 50%; z-index: 1;
+      background: rgba(143,164,170,.25); transform: translate(-50%,-50%); pointer-events: none; }
+    .aperture::before { width: 75%; height: 1px; }
+    .aperture::after { width: 1px; height: 75%; }
+    .dpad { position: absolute; inset: 18%; display: grid; grid-template: repeat(3,1fr)/repeat(3,1fr); z-index: 2; }
+    .drive { border: 0; margin: 3px; border-radius: 8px; background: rgba(23,36,43,.84); cursor: pointer;
+      font-size: 22px; transition: background .12s, transform .12s; touch-action: none; }
+    .drive:hover { background: #3b5964; }
+    .drive:active, .drive.active { background: var(--teal); color: var(--ink); transform: scale(.94); }
+    .drive.home { border-radius: 50%; background: var(--amber); color: var(--ink); font-size: 16px; font-weight: 900; }
+    .drive.home:hover { background: #ffc467; }
+
+    .speed { display: grid; gap: 10px; }
+    .speed-value { font: 800 40px/1 ui-monospace, monospace; color: var(--amber); }
+    input[type="range"] { width: 100%; accent-color: var(--amber); }
+    .stack { display: grid; gap: 9px; }
+    .row { display: flex; gap: 9px; align-items: center; }
+    .row > * { flex: 1; }
+    .button { border: 1px solid #58717b; background: #2d4650; padding: 10px 12px; border-radius: 5px;
+      cursor: pointer; font-weight: 750; transition: border-color .12s, background .12s; }
+    .button:hover { background: #385662; border-color: #76919a; }
+    .button.primary { background: var(--teal); border-color: var(--teal); color: #102329; }
+    .button[aria-pressed="true"] { background: var(--amber); border-color: var(--amber); color: #17242b; }
+    .button.warn { border-color: #a77b39; color: #ffd38b; }
+    .button.danger { border-color: #9f5149; color: #ffaaa1; }
+    .hold { touch-action: none; user-select: none; }
+
+    .field { display: grid; gap: 5px; }
+    .field input { width: 100%; border: 1px solid #4b6570; background: #17282f; color: var(--screen);
+      border-radius: 4px; padding: 9px 10px; font-family: ui-monospace, monospace; }
+    .absolute { display: grid; grid-template-columns: repeat(2,1fr); gap: 9px; border-top: 1px solid var(--line); padding-top: 16px; margin-top: 18px; }
+    .absolute .wide { grid-column: 1 / -1; }
+
+    .lens-control { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .lens-control .button { min-height: 64px; }
+    .section { border-top: 1px solid var(--line); padding-top: 16px; margin-top: 18px; }
+    .section-title { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 11px; }
+    .face-count { font: 800 26px ui-monospace, monospace; color: var(--teal); }
+    .toggle-row { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+    .danger-zone { background: rgba(120,43,37,.13); border: 1px solid rgba(228,111,97,.35); padding: 12px; border-radius: 5px; }
+
+    .message { min-height: 22px; margin-top: 16px; font: 600 12px/1.4 ui-monospace, monospace; color: var(--muted); }
+    .message.error { color: #ff9d93; }
+    .message.ok { color: #6ee0ce; }
+    footer { margin-top: 16px; color: var(--muted); font: 11px/1.5 ui-monospace, monospace; }
+
+    @media (max-width: 850px) {
+      .console { grid-template-columns: 1fr; }
+      .telemetry { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 540px) {
+      .shell { width: min(100% - 18px, 1180px); padding-top: 16px; }
+      .topbar { align-items: flex-start; flex-direction: column; gap: 12px; }
+      .ptz-grid { grid-template-columns: 1fr; }
+      .aperture { max-width: 330px; }
+      .telemetry { grid-template-columns: 1fr 1fr; }
+      .readout strong { font-size: 15px; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">Cisco Precision 60 · DORIC</div>
+        <h1>Camera console</h1>
+      </div>
+      <div class="connection"><span id="lamp" class="lamp"></span><span id="connection">Connecting</span></div>
+    </header>
+
+    <section class="telemetry" aria-label="Camera telemetry">
+      <div class="readout"><span class="label">Pan</span><strong id="pan">—</strong></div>
+      <div class="readout"><span class="label">Tilt</span><strong id="tilt">—</strong></div>
+      <div class="readout"><span class="label">Zoom</span><strong id="zoom">—</strong></div>
+      <div class="readout"><span class="label">Focus</span><strong id="focus">—</strong></div>
+    </section>
+
+    <section class="console">
+      <article class="bay">
+        <div class="bay-head"><h2>Pan / tilt</h2><span class="key-hint">Arrow keys enabled</span></div>
+        <div class="ptz-grid">
+          <div class="aperture" aria-label="Pan and tilt directional controls">
+            <div class="dpad">
+              <button class="drive hold" data-move="up_left" aria-label="Move up-left">↖</button>
+              <button class="drive hold" data-move="up" aria-label="Move up">↑</button>
+              <button class="drive hold" data-move="up_right" aria-label="Move up-right">↗</button>
+              <button class="drive hold" data-move="left" aria-label="Move left">←</button>
+              <button class="drive home" id="home" aria-label="Reset pan and tilt">⌾</button>
+              <button class="drive hold" data-move="right" aria-label="Move right">→</button>
+              <button class="drive hold" data-move="down_left" aria-label="Move down-left">↙</button>
+              <button class="drive hold" data-move="down" aria-label="Move down">↓</button>
+              <button class="drive hold" data-move="down_right" aria-label="Move down-right">↘</button>
+            </div>
+          </div>
+          <div class="speed">
+            <span class="label">Drive speed</span>
+            <output class="speed-value" id="speed-value">5</output>
+            <input id="speed" type="range" min="1" max="15" value="5" aria-label="Drive speed">
+            <button class="button" id="stop">Stop motion</button>
+            <button class="button" id="refresh">Refresh state</button>
+          </div>
+        </div>
+
+        <div class="absolute">
+          <label class="field"><span class="label">Pan native</span><input id="abs-pan" type="number" placeholder="unchanged"></label>
+          <label class="field"><span class="label">Tilt native</span><input id="abs-tilt" type="number" placeholder="unchanged"></label>
+          <label class="field"><span class="label">Zoom native</span><input id="abs-zoom" type="number" placeholder="unchanged"></label>
+          <label class="field"><span class="label">Focus native</span><input id="abs-focus" type="number" placeholder="unchanged"></label>
+          <button class="button primary wide" id="set-position">Move to entered position</button>
+        </div>
+      </article>
+
+      <aside class="bay">
+        <div class="bay-head"><h2>Lens / intelligence</h2><span class="key-hint">Hold to drive</span></div>
+        <div class="lens-control">
+          <button class="button hold" data-zoom="in">Zoom in</button>
+          <button class="button hold" data-zoom="out">Zoom out</button>
+          <button class="button hold" data-focus="near">Focus near</button>
+          <button class="button hold" data-focus="far">Focus far</button>
+        </div>
+        <div class="row" style="margin-top:9px">
+          <button class="button" id="autofocus">Trigger autofocus</button>
+          <button class="button" id="stop-lens">Stop lens</button>
+        </div>
+
+        <div class="section">
+          <div class="section-title"><span class="label">Face detection / OSD</span><strong class="face-count" id="face-count">0</strong></div>
+          <div class="key-hint" id="tracker-state" style="margin:-4px 0 10px">History idle</div>
+          <div class="stack">
+            <div class="toggle-row">
+              <button class="button primary" id="auto-track" aria-pressed="false">Auto tracking off</button>
+              <button class="button" id="face-overlay" aria-pressed="false">Device boxes off</button>
+            </div>
+            <button class="button" id="detect-faces">Start detection only</button>
+            <div class="row"><button class="button" id="draw-faces">Draw latest once</button><button class="button" id="clear-osd">Clear OSD</button></div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-title"><span class="label">Tracking modes</span></div>
+          <div class="toggle-row">
+            <button class="button" data-toggle="speakertrack" data-enabled="true">SpeakerTrack on</button>
+            <button class="button" data-toggle="speakertrack" data-enabled="false">SpeakerTrack off</button>
+            <button class="button" data-toggle="hunter_mode" data-enabled="true">Hunter on</button>
+            <button class="button" data-toggle="hunter_mode" data-enabled="false">Hunter off</button>
+          </div>
+        </div>
+
+        <div class="section danger-zone">
+          <div class="section-title"><span class="label">Power</span></div>
+          <div class="row"><button class="button warn" data-power="reboot">Reboot</button><button class="button danger" data-power="off">Power off</button></div>
+        </div>
+        <div id="message" class="message" role="status" aria-live="polite">Ready.</div>
+      </aside>
+    </section>
+    <footer>Local example server · native motor values · calibrated 1920×1080 face tracking</footer>
+  </main>
+
+  <script>
+    const TOKEN = "__CONTROL_TOKEN__";
+    const $ = (id) => document.getElementById(id);
+    const message = $("message");
+    let activeKeyboard = null;
+
+    function notify(text, kind = "ok") {
+      message.textContent = text;
+      message.className = `message ${kind}`;
+    }
+
+    async function command(payload, quiet = false) {
+      try {
+        const response = await fetch("/api/command", {
+          method: "POST",
+          headers: {"Content-Type": "application/json", "X-Control-Token": TOKEN},
+          body: JSON.stringify(payload),
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || `HTTP ${response.status}`);
+        render(data);
+        if (!quiet) notify(`${payload.command} sent`);
+        return data;
+      } catch (error) {
+        notify(error.message, "error");
+        return null;
+      }
+    }
+
+    function render(state) {
+      $("lamp").classList.toggle("online", state.connected);
+      $("connection").textContent = state.connected ? `Online · ${state.address}` : "Disconnected";
+      const pos = state.position || {};
+      for (const axis of ["pan", "tilt", "zoom", "focus"]) $(axis).textContent = pos[axis] ?? "—";
+      $("face-count").textContent = state.faces?.length ?? 0;
+      const tracker = state.tracker || {};
+      const filtered = tracker.filtered_face;
+      $("tracker-state").textContent = filtered
+        ? `Filtered ${filtered[0]},${filtered[1]} · ${filtered[2]}px · ${tracker.history_samples} samples · zoom ${tracker.zoom_ready ? "ready" : `${tracker.zoom_window_samples}/4`}`
+        : state.auto_tracking ? "Searching · slow zoom-out gate" : "History idle";
+      $("auto-track").setAttribute("aria-pressed", String(Boolean(state.auto_tracking)));
+      $("auto-track").textContent = state.auto_tracking ? "Auto tracking on" : "Auto tracking off";
+      $("face-overlay").setAttribute("aria-pressed", String(Boolean(state.face_overlay)));
+      $("face-overlay").textContent = state.face_overlay ? "Device boxes on" : "Device boxes off";
+      if (state.last_error) notify(state.last_error, "error");
+    }
+
+    async function poll() {
+      try {
+        const response = await fetch("/api/state", {cache: "no-store"});
+        render(await response.json());
+      } catch (error) {
+        $("lamp").classList.remove("online");
+        $("connection").textContent = "Server unavailable";
+      }
+    }
+
+    const speed = () => Number($("speed").value);
+    $("speed").addEventListener("input", () => $("speed-value").textContent = $("speed").value);
+
+    function bindHold(selector, startPayload, stopPayload) {
+      document.querySelectorAll(selector).forEach((button) => {
+        let held = false;
+        const stop = async () => {
+          if (!held) return;
+          held = false;
+          button.classList.remove("active");
+          await command(stopPayload(button), true).catch(() => {});
+        };
+        button.addEventListener("pointerdown", async (event) => {
+          event.preventDefault(); held = true; button.classList.add("active");
+          button.setPointerCapture(event.pointerId);
+          await command(startPayload(button), true).catch(() => {});
+        });
+        button.addEventListener("pointerup", stop);
+        button.addEventListener("pointercancel", stop);
+        button.addEventListener("lostpointercapture", stop);
+      });
+    }
+
+    bindHold("[data-move]", (b) => ({command:"move", direction:b.dataset.move, speed:speed()}), () => ({command:"stop_pan_tilt"}));
+    bindHold("[data-zoom]", (b) => ({command:"zoom", direction:b.dataset.zoom, speed:speed()}), () => ({command:"stop_zoom"}));
+    bindHold("[data-focus]", (b) => ({command:"focus", direction:b.dataset.focus, speed:speed()}), () => ({command:"stop_focus"}));
+
+    $("stop").onclick = () => command({command:"stop_pan_tilt"});
+    $("home").onclick = () => command({command:"home"});
+    $("refresh").onclick = () => command({command:"refresh"});
+    $("autofocus").onclick = () => command({command:"autofocus"});
+    $("stop-lens").onclick = async () => { await command({command:"stop_zoom"}, true); await command({command:"stop_focus"}); };
+    $("auto-track").onclick = () => command({
+      command:"auto_tracking",
+      enabled:$("auto-track").getAttribute("aria-pressed") !== "true",
+    });
+    $("face-overlay").onclick = () => command({
+      command:"face_overlay",
+      enabled:$("face-overlay").getAttribute("aria-pressed") !== "true",
+    });
+    $("detect-faces").onclick = () => command({command:"face_detection"});
+    $("draw-faces").onclick = () => command({command:"draw_faces"});
+    $("clear-osd").onclick = () => command({command:"clear_osd"});
+
+    $("set-position").onclick = () => {
+      const payload = {command:"position"};
+      for (const axis of ["pan", "tilt", "zoom", "focus"]) {
+        const value = $(`abs-${axis}`).value;
+        if (value !== "") payload[axis] = Number(value);
+      }
+      command(payload);
+    };
+
+    document.querySelectorAll("[data-toggle]").forEach((button) => {
+      button.onclick = () => command({command:button.dataset.toggle, enabled:button.dataset.enabled === "true"});
+    });
+    document.querySelectorAll("[data-power]").forEach((button) => {
+      button.onclick = () => {
+        const action = button.dataset.power;
+        if (confirm(`${action === "off" ? "Power off" : "Reboot"} the camera?`)) command({command:"power", action});
+      };
+    });
+
+    const keyDirections = {ArrowLeft:"left", ArrowRight:"right", ArrowUp:"up", ArrowDown:"down"};
+    window.addEventListener("keydown", (event) => {
+      if (!keyDirections[event.key] || event.repeat || event.target.matches("input")) return;
+      event.preventDefault(); activeKeyboard = event.key;
+      command({command:"move", direction:keyDirections[event.key], speed:speed()}, true).catch(() => {});
+    });
+    window.addEventListener("keyup", (event) => {
+      if (event.key !== activeKeyboard) return;
+      activeKeyboard = null; command({command:"stop_pan_tilt"}, true).catch(() => {});
+    });
+    window.addEventListener("blur", () => {
+      if (activeKeyboard) { activeKeyboard = null; command({command:"stop_pan_tilt"}, true).catch(() => {}); }
+    });
+
+    poll();
+    setInterval(poll, 1000);
+  </script>
+</body>
+</html>
